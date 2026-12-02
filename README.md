@@ -23,17 +23,17 @@ There is also a [Streamlit app](#curve-explorer-app) for looking at the curve on
 ## Today
 
 <!-- today:start -->
-### Energy brief: Monday 30 November 2026
+### Energy brief: Wednesday 02 December 2026
 
 **Curves and signals** (futures from Yahoo Finance; carry is the annualised slope between the 2nd and
 4th listed contracts, the same definition as the backtest)
 
-| | Front month | 12th month | Curve | Carry vs 5-year norm for November | Long only when backwardated | Carry long-short |
+| | Front month | 12th month | Curve | Carry vs 5-year norm for December | Long only when backwardated | Carry long-short |
 |---|---|---|---|---|---|---|
-| WTI crude oil | $82.43 (Jan 2027) | $72.10 | backwardation (+15.5%) | +13.7% | long | long |
-| RBOB gasoline | $2.415 (Dec 2026) | $2.264 | contango (-4.9%) | -0.1% | flat | short |
-| Heating oil / ULSD | $3.632 (Dec 2026) | $3.100 | backwardation (+15.3%) | +5.8% | long | short |
-| Natural gas | $3.41 (Jan 2027) | $3.90 | backwardation (+159.6%) | +90.4% | long | long |
+| WTI crude oil | $86.20 (Jan 2027) | $73.63 | backwardation (+18.8%) | +16.3% | long | long |
+| RBOB gasoline | $2.537 (Jan 2027) | $2.282 | contango (-49.9%) | -3.6% | flat | short |
+| Heating oil / ULSD | $3.746 (Jan 2027) | $3.137 | backwardation (+25.4%) | +9.4% | long | short |
+| Natural gas | $3.52 (Jan 2027) | $3.88 | backwardation (+164.4%) | +163.3% | long | long |
 
 **Spot** (EIA, as of 24 Nov 2026). Brent trades $9.56 above WTI.
 
@@ -47,20 +47,20 @@ There is also a [Streamlit app](#curve-explorer-app) for looking at the curve on
 
 **Headlines**
 
-- [AAA reports Georgia Gas Prices Slide After Thanksgiving](https://news.google.com/rss/articles/CBMihAFBVV95cUxNTW5CUVgwckYybWtXcXpnb0VtaGU0WlM3NXExMTNPdTllam5GWDAtMmVvZWV0UENab1RPWmtONjA3NmpvZ3hzclhoanhock40RTA0aGtpNXJmYTJQQTU2bFJhSTN4UVJLNXpsTFFVeS1JSkU1cDNiQ0JxVzFWa2haXzVNMFY?oc=5) (WNEG Radio)
-- [Average gasoline prices in Virginia have fallen in the last week: GasBuddy](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbjhST0VUeU5UVVkwUE9qV0xXQkhoYVVMbTc0VXp3NVBVeGs3NXpZM2FiY0lMZFBEZXhJRUhjb21FQzBTUUFvNVQ4ZGlVYWI5NGV6V0RkZUs5NlpONldlTFpCQ05YLWltYS1zSkhoNmNXenNQdVVYV1hiZW9Rb25oRmhqRHJYblc2VmN3WE1zczlSQ3luS015c1IyYWFKbVFkZFdfODFIRmN4cjJUaExyZUEyTzdQdHZ5WXc?oc=5) (WJLA)
-- [Washington gas prices retreat, but still among nation’s highest](https://news.google.com/rss/articles/CBMisAFBVV95cUxNSXJYU0hvcmhjUkcycjlrQk5veGZ4d0d3ZFlnYnhkaG43NllieEtGUjhsY1Zfdi1DNmxUR2cyN2RfMHhJeENZUkhib0dPdHFDN25SZ3NwRk9VcE8xbVoxWkIzam5jLXlJZHZDdkw4dFppOW93MUU0RlM4LWttbHBQa2NIUHFkcnQ2RXR4ekNkT3h1eV9oRXcxY0FqV0k2R3RqZFAxT0V0WUFkSFZhRWxPVA?oc=5) (Columbia Basin Herald)
-- [Gas prices down nearly 9 cents a gallon in Wyoming in past week](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZHNtTHkxWVZuUFNwWDUxaFZzdVdpek9Fb2tLMml4N0V6enpPTktxUFJRY1d3bnozUDBKcUxnVk5IejBUZEFuX09MUnRzSFVYNkx4UTJUdEVKUUp6Z3BpcnItSGNrQ180dGdVYmt0X3Fia21DajFfZ3FiYjV5WTVacy0ybmpLQzJVM1dXcFRoVDRCUFoyemlTQUxud0R2dHdMcGFrU1laM0VLcDRYZkV6ckF2UEJSSkg4eDVZaE12Ul8zYVFsc3NrNzdlTE04MXl2OG4wTTlwaEMySHBOVE1lR2RXQnY1OHBLNW1Fa1JR?oc=5) (WyomingNews.com)
-- [Georgia Gov. Brian Kemp extends gas tax suspension through Dec. 30](https://news.google.com/rss/articles/CBMiowFBVV95cUxNWUlSclFKYVp1d2FlVFZWaGE1a0tzdmFyZXluZjBKV1hpMEcxVlhxWnFtWElOOFhxZ3ZlVk5NaXZDRG1ZNUlCY2ZpYU04cWlRUGRPUVVaSGNWR3JvTUhJN3JFWmVSQ29Xd1ZfOVQ3Mnl3ejlIVlZtY29IdjQ1X0txOTk3SW16bTZKMHpjOXowVU40Y2FLRzZpUUEyS0paRUxyN0pZ?oc=5) (WTXL ABC 27 Tallahassee News)
-- [Oil prices post first monthly loss since June despite Iran war supply risks](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EOWowaF9SS0lHeFlGOUZGamh5VUxaV1VZc19uWXE0ZzhvVC1CbkQyNkpCYXpqLUVnT0FQUmgtdVdiRi1jbG04el9QM3UtLVl0dWc?oc=5) (Iran International)
-- [Gov. Kemp suspends Georgia gas tax for nearly rest of year day before prices were set to rise](https://news.google.com/rss/articles/CBMiiwJBVV95cUxPMWM2eURSQ1ptcDAzX3J1M2RIMnVmblUwMWhveXpHaFZQNkwxZkMzU0pXZGlZQko3Q0xNNDVuRkNMa05XbmdpNWZaeUh3Sm5iZUF0VEw4azBqbTlSWEgzeWZDclBLMHBDMGVXV0xxd0VLcmM4TnZCWlJlWW9fNFJrbUxyLWM4S2VWUTlEc1R6SWhJRHR1SDRaMnRwOElCQnhuSlJLQThNVHFUYXp4WS1RRXRKOVhIUjJIRVk1YmRpcHJrd2d4bk51NU5ncVNxTzJhd3NUenpzSmJ5dmRXUXdKMGw4WWV3dTNYblB5ZjFCenRGdFFxdkhLeEZOdE4wQVdVbzBuRTB3aGJTc0E?oc=5) (11Alive.com)
-- [Minnesota Gas Prices Drop 18.6 Cents To $3.26 A Gallon](https://news.google.com/rss/articles/CBMiakFVX3lxTE1nYmVzRnVINXFhcXBXdXVHNmxvMk9GSTBUa0xGeG9XcmotQ2owaXhfNEFSbWtob1hFSS00SW8xTmlnOHpsV1djUVZxYk1aSjJkX1JiNk1ZUmZYMXhpcjhzQ0M4YVFUckVBcnc?oc=5) (KROC-AM)
+- [Today's fuel prices (December 2nd): World oil prices surge, will gasoline prices reverse?](https://news.google.com/rss/articles/CBMimwFBVV95cUxQMmxZNFJnX0VZWUg3VFdlMlA0LUViSVYtaUIxa3JjOUFzZnA4aVRJdEhyek9vS09kb0Rjd1I1VFJpMWxGNXctZWJZNWlYREYwb3pUSmZSaFotVDRHcVpIOGNPZHJaRG80d1JzejNGTzJibC1jYkQ1N2xSZ19VNkkyTzJTdHBNc0dEcVIwdGt6Ri13T2tZWUZ6XzJZcw?oc=5) (Vietnam.vn)
+- [API: US crude stocks reverse course after three weekly gains](https://news.google.com/rss/articles/CBMipAFBVV95cUxORFU2T2wydWZDZFhDMUZFQ1ZqMDI1SXhZRUotMlZOQ2dpUHlLeFo2NDZ0MV9sU3ZJU1N5a2xCQ3h2MEZROWtXMWN6MlctWWxxYlA3S3hNaFZuYkRVelh3bWZsMzRBYXRfalFhbmZmaWxJaGdYVFNBREpoN1FZdDNEWHNEWlRyTWh4c1JvaFM3dmRrMTlXcHkyREtrODRNMzRQYS1scg?oc=5) (Quantum Commodity Intelligence)
+- [US Treasury yields, oil prices surge amid stronger economic outlook](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNTZnUzNZOEdIZTFwVUM1N0NVWFZuSXZxMzEzR0lpdXdSbWR0elpZbnI1WExqV3VZNjl3Ujk4RzFCOUZBcTBSeEhmTERzZ2FiS1U4RGRMcEVSLWhoQ2k2XzJ6ZnJ3Q0JzZGdkTlBhdUFpSHlON3o5aVdEZlV6bjYwdVExMlpNSm96XzFja2tCZ182NDRNaVdQTlpB?oc=5) (Crypto Briefing)
+- [US Gas Prices Slip Below $3.50 a Gallon as Oil Retreats and Winter Demand Cools](https://news.google.com/rss/articles/CBMidkFVX3lxTE9QVXY2WkRJWUFsVndJcU83VHd0c0s0QkZrNjVod0VaRkdRRjBqNDB2N3hkT0xPQkdEM2ttbDBWcnBOTHhOSjhFZmRyNXJKMzlKMmw2OHIwbTE1T2hTc0ZYbmpBajdoVE9FOEMzM0tldXgtQXVsTWc?oc=5) (BigGo Finance)
+- [Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy](https://news.google.com/rss/articles/CBMi5AFBVV95cUxObW1SV2NsQnB4WmE5MjU1YUQ2c0UybEdyaU5vcnBSdTB4NTdmNE05M2FaRHdpU1drMTNLQm9OOWxELUpVR212YTMzSENXSVR1MU1zRG1SeXRxQkl1UlB0LU9nVWQ1S2VsekxMbjBYYjN5M2EzdDVYaW9ZZTV3OWxYOElMOTJEQ2V5aXlubnNZc0V5YU5TMGhSMXRMSnNiRVpJU1pPVjBkU3Z0cVhMZFJTZ19zOWlrMDBzTTJWOFZwbjQ0eUVBRUNoZ0hyRVBybXU4bmJ2a0F6OWw4MGFxYklvelM1Rmk?oc=5) (MarketWatch)
+- [California Sues Berkshire Hathaway Units Over Alleged Gasoline Price Manipulation](https://news.google.com/rss/articles/CBMinAFBVV95cUxQU0xmTklhRGxjS19nT2RhX29TZnJzU3pNNkVhNWFHcEpLQ3RqbjFKSU5EeTJRRmdCTnVlMVpSZlNQZG9ucW1ZVE4xazh6ZTF4ekxNZ2hfM3hOUHFYY3JkWGdqOWNPVzNSSUdINGlJUzFPWmJPaWM0ZlNtOGVJaWU2a1lwc2I0SUNtbnRNS2UwcU9wRzJRRVNLZTNxbUg?oc=5) (Barron's)
+- [Fuel Prices Could Keep Rising for Months After Hormuz Reopens, US EIA Says](https://news.google.com/rss/articles/CBMipwFBVV95cUxQeXMxOTdGVzVOLUhfa3hkbXliUU40aGNWanZ1RFRPMktrQVFZTW82UGhoOXpkR0k2cTZxQS1OYlR3NVM4MDZ2dTBOSHVPYXpOdnZpSXNCOWVHYXFKUWdxV2NPVzdfdUl0NXhlcnY3SWdxMjdkMGQ2ZlZOS3U3dkZtYVRQaDFvQXJQcGNBdVB6UFlhY3RDSzd1bW1Hd3V3b0FTaEVSeUNiUQ?oc=5) (EnergyNow.com)
+- [Plunging local Ohio gasoline prices woo Pa. motorists](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQ2NqZlZvcHRBempoX2RCRy1FNjFjYWdZeTJwMFctWTBrTXRDR3luWnBEc2dfcTBfRmNoLTExNFBsdEdVRFRBeE53UUoxaWltVWxfUmhXc3MwNXJWVEpKNkJwYlFFdmo3Y3lVQnNtWU5wVXZTNEJ0eVV0Q05mRnFwUnhLeXItYjEzbjdWMkhPWjRQazNENGNBWWF6cGk5dGg0X1VFejZLamIwaGYwZG5EdGFTd19GbVhTZnVYQTFXcFFtOUl2anEwMkVBVHNVTzZPYkNLZTV6WERrSm5Uc0Q3NA?oc=5) (sharonherald.com)
 
 **From EIA**
 
+- [Hawaii imports fuel to supplement its lone oil refinery](https://www.eia.gov/todayinenergy/detail.php?id=68545)
 - [California is a large and changing fuel market](https://www.eia.gov/todayinenergy/detail.php?id=68544)
 - [Global electricity generation more than doubled from 2000 to 2025](https://www.eia.gov/todayinenergy/detail.php?id=68525)
-- [Almost 60% of primary energy used for electricity is lost to conversion and transmission](https://www.eia.gov/todayinenergy/detail.php?id=68504)
 
 <sub>Signals follow the rules tested in this repo. The backtest shows they are weak, so treat them as
 a description of the curve, not a recommendation. Not investment advice.</sub>
