@@ -23,44 +23,44 @@ There is also a [Streamlit app](#curve-explorer-app) for looking at the curve on
 ## Today
 
 <!-- today:start -->
-### Energy brief: Wednesday 02 December 2026
+### Energy brief: Thursday 03 December 2026
 
 **Curves and signals** (futures from Yahoo Finance; carry is the annualised slope between the 2nd and
 4th listed contracts, the same definition as the backtest)
 
 | | Front month | 12th month | Curve | Carry vs 5-year norm for December | Long only when backwardated | Carry long-short |
 |---|---|---|---|---|---|---|
-| WTI crude oil | $86.20 (Jan 2027) | $73.63 | backwardation (+18.8%) | +16.3% | long | long |
-| RBOB gasoline | $2.537 (Jan 2027) | $2.282 | contango (-49.9%) | -3.6% | flat | short |
-| Heating oil / ULSD | $3.746 (Jan 2027) | $3.137 | backwardation (+25.4%) | +9.4% | long | short |
-| Natural gas | $3.52 (Jan 2027) | $3.88 | backwardation (+164.4%) | +163.3% | long | long |
+| WTI crude oil | $87.15 (Jan 2027) | $74.10 | backwardation (+18.9%) | +16.4% | long | long |
+| RBOB gasoline | $2.567 (Jan 2027) | $2.306 | contango (-50.2%) | -3.8% | flat | short |
+| Heating oil / ULSD | $3.743 (Jan 2027) | $3.169 | backwardation (+21.4%) | +5.4% | long | short |
+| Natural gas | $3.52 (Jan 2027) | $3.88 | backwardation (+165.9%) | +164.8% | long | long |
 
-**Spot** (EIA, as of 24 Nov 2026). Brent trades $9.56 above WTI.
+**Spot** (EIA, as of 01 Dec 2026). Brent trades $11.56 above WTI.
 
 | | Price | 1 week | 1 month |
 |---|---|---|---|
-| WTI | $82.24 | -8.1% | -25.0% |
-| Brent | $91.80 | -1.2% | -28.4% |
+| WTI | $86.72 | +5.4% | -19.4% |
+| Brent | $98.28 | +7.1% | -18.2% |
 
-**Cushing crude stocks** (EIA weekly, 20 Nov 2026): 25.6 million barrels,
--0.5 million on the week, vs 25.3 million on average for this week over the past five years.
+**Cushing crude stocks** (EIA weekly, 27 Nov 2026): 25.0 million barrels,
+-0.6 million on the week, vs 26.0 million on average for this week over the past five years.
 
 **Headlines**
 
-- [Today's fuel prices (December 2nd): World oil prices surge, will gasoline prices reverse?](https://news.google.com/rss/articles/CBMimwFBVV95cUxQMmxZNFJnX0VZWUg3VFdlMlA0LUViSVYtaUIxa3JjOUFzZnA4aVRJdEhyek9vS09kb0Rjd1I1VFJpMWxGNXctZWJZNWlYREYwb3pUSmZSaFotVDRHcVpIOGNPZHJaRG80d1JzejNGTzJibC1jYkQ1N2xSZ19VNkkyTzJTdHBNc0dEcVIwdGt6Ri13T2tZWUZ6XzJZcw?oc=5) (Vietnam.vn)
-- [API: US crude stocks reverse course after three weekly gains](https://news.google.com/rss/articles/CBMipAFBVV95cUxORFU2T2wydWZDZFhDMUZFQ1ZqMDI1SXhZRUotMlZOQ2dpUHlLeFo2NDZ0MV9sU3ZJU1N5a2xCQ3h2MEZROWtXMWN6MlctWWxxYlA3S3hNaFZuYkRVelh3bWZsMzRBYXRfalFhbmZmaWxJaGdYVFNBREpoN1FZdDNEWHNEWlRyTWh4c1JvaFM3dmRrMTlXcHkyREtrODRNMzRQYS1scg?oc=5) (Quantum Commodity Intelligence)
-- [US Treasury yields, oil prices surge amid stronger economic outlook](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNTZnUzNZOEdIZTFwVUM1N0NVWFZuSXZxMzEzR0lpdXdSbWR0elpZbnI1WExqV3VZNjl3Ujk4RzFCOUZBcTBSeEhmTERzZ2FiS1U4RGRMcEVSLWhoQ2k2XzJ6ZnJ3Q0JzZGdkTlBhdUFpSHlON3o5aVdEZlV6bjYwdVExMlpNSm96XzFja2tCZ182NDRNaVdQTlpB?oc=5) (Crypto Briefing)
-- [US Gas Prices Slip Below $3.50 a Gallon as Oil Retreats and Winter Demand Cools](https://news.google.com/rss/articles/CBMidkFVX3lxTE9QVXY2WkRJWUFsVndJcU83VHd0c0s0QkZrNjVod0VaRkdRRjBqNDB2N3hkT0xPQkdEM2ttbDBWcnBOTHhOSjhFZmRyNXJKMzlKMmw2OHIwbTE1T2hTc0ZYbmpBajdoVE9FOEMzM0tldXgtQXVsTWc?oc=5) (BigGo Finance)
-- [Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy](https://news.google.com/rss/articles/CBMi5AFBVV95cUxObW1SV2NsQnB4WmE5MjU1YUQ2c0UybEdyaU5vcnBSdTB4NTdmNE05M2FaRHdpU1drMTNLQm9OOWxELUpVR212YTMzSENXSVR1MU1zRG1SeXRxQkl1UlB0LU9nVWQ1S2VsekxMbjBYYjN5M2EzdDVYaW9ZZTV3OWxYOElMOTJEQ2V5aXlubnNZc0V5YU5TMGhSMXRMSnNiRVpJU1pPVjBkU3Z0cVhMZFJTZ19zOWlrMDBzTTJWOFZwbjQ0eUVBRUNoZ0hyRVBybXU4bmJ2a0F6OWw4MGFxYklvelM1Rmk?oc=5) (MarketWatch)
-- [California Sues Berkshire Hathaway Units Over Alleged Gasoline Price Manipulation](https://news.google.com/rss/articles/CBMinAFBVV95cUxQU0xmTklhRGxjS19nT2RhX29TZnJzU3pNNkVhNWFHcEpLQ3RqbjFKSU5EeTJRRmdCTnVlMVpSZlNQZG9ucW1ZVE4xazh6ZTF4ekxNZ2hfM3hOUHFYY3JkWGdqOWNPVzNSSUdINGlJUzFPWmJPaWM0ZlNtOGVJaWU2a1lwc2I0SUNtbnRNS2UwcU9wRzJRRVNLZTNxbUg?oc=5) (Barron's)
-- [Fuel Prices Could Keep Rising for Months After Hormuz Reopens, US EIA Says](https://news.google.com/rss/articles/CBMipwFBVV95cUxQeXMxOTdGVzVOLUhfa3hkbXliUU40aGNWanZ1RFRPMktrQVFZTW82UGhoOXpkR0k2cTZxQS1OYlR3NVM4MDZ2dTBOSHVPYXpOdnZpSXNCOWVHYXFKUWdxV2NPVzdfdUl0NXhlcnY3SWdxMjdkMGQ2ZlZOS3U3dkZtYVRQaDFvQXJQcGNBdVB6UFlhY3RDSzd1bW1Hd3V3b0FTaEVSeUNiUQ?oc=5) (EnergyNow.com)
-- [Plunging local Ohio gasoline prices woo Pa. motorists](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQ2NqZlZvcHRBempoX2RCRy1FNjFjYWdZeTJwMFctWTBrTXRDR3luWnBEc2dfcTBfRmNoLTExNFBsdEdVRFRBeE53UUoxaWltVWxfUmhXc3MwNXJWVEpKNkJwYlFFdmo3Y3lVQnNtWU5wVXZTNEJ0eVV0Q05mRnFwUnhLeXItYjEzbjdWMkhPWjRQazNENGNBWWF6cGk5dGg0X1VFejZLamIwaGYwZG5EdGFTd19GbVhTZnVYQTFXcFFtOUl2anEwMkVBVHNVTzZPYkNLZTV6WERrSm5Uc0Q3NA?oc=5) (sharonherald.com)
+- [Will Oil Prices Keep Rising in December 2026?](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSjFZRS04RHpwNlE0Z1pxMXJUa1p4dUc1UXF0MXlkUFo0bElMcFZGR2JUM3UxMGdWTTN6dG9wSmYzaVF6TlE5LWl6c3hZYlVWN3JkaUhJX1VEMjlqb3ZsQ3ExMGk3Y0Z3U3hXN1Q2dC1UTmhjc1pYdU0zTEJ1MUVBc0FQSmVtWi1RdmljRVl6RWpSZw?oc=5) (Yahoo Finance)
+- [Gasoline Cracks: From Penthouse to Outhouse in Ten Weeks](https://news.google.com/rss/articles/CBMigwFBVV95cUxNX2h0R1llTWNoRE56T3R0RUttUnA1OGdheVpuZDNFSEROZnJoOUJvMTFuLS1QeUx4WmR4eWo3aTQ1SWRJWVNLYW41TGdwMjY4WENXTlV3R3BYTGFHS09DYzhrRVZRcnBvXzltVGxjNl9lV2NkRDF6c01FNE1NZThlNEFIdw?oc=5) (The Dark Side Of The Boom)
+- [Today's fuel prices (December 3rd): World oil prices rise, what will gasoline prices be like this afternoon?](https://news.google.com/rss/articles/CBMimwFBVV95cUxOU2Z3MFFOdm1RS2NTTlhGX3lHVnlsN3FmTGROMnZGeGdCWUJ2V0VaTC1kMnJ3cVJUZUtxcW5kYmRGMWo0dW5MeWpJSkQzX29qVXFtdUZjbE5jcUtQOTJ5UnlNWnpFY3d6TkhzdVFSd2NKaUJBdDYtVHA2UUFqZWtJZnByN0ZLczlOXzBkZVlnT3NkTUtTZWx5UWtaMA?oc=5) (Vietnam.vn)
+- [Gas prices drop during holiday season, but may slightly rise also](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNFQ4Qm1UUVA3WVdfbktoSExBdkc0MGd1TmlNUU9kalMtWjFUQVFkY3ZYdVFhMFRCWE9zWEJKVml1aWV1RlFqMmVTQ1laVnVJN2NoSUZJTF85czlVMzJrTElESEJUV2YyX0dmSzlpN3VVM3RPVWw0bkxjWlBlbTFWcFl1SFJzU0pmZXMxbFBBb2lHT0s2ZUJRZmRRUXlpQmZsRXZZaEVDY24tT3c?oc=5) (Ste. Genevieve Herald)
+- [If OPEC falls apart, who will manage the global oil market?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObGk5MVpDOUdXQmZ0MlFQRGhsVS1TLUZEbFBVNmRnVExxbEp3cWtJamlqME45c19SaDNDWHJrSHBBYnVBVGpZemFCSnpHTVhqT21BZTRHeTBERkhoTEhlZWRmQTBJYWJVZHd6UG5fZkN2MDhYb2kwV0o2YXMtVFN6TGI2LW0xTGllOXRYWUM2TlhEOWlRdWhlaGMxT3FKZ21rS0RzbGtyQlfSAawBQVVfeXFMT1dlQ0k0RlVhYkJqcTdvZXlWZEMtYVd4LVVYcW1nalhWa2JIcFJHdkR2bkNIOVN6VnlvQXZFVHZIbXdTREhoY1o5U3BSc05KeW83TGx1aVdXN1Jxc25rRWNRVF9Ed0lndklHWVhsNEd4ZWJMbnJtX1g1VG5QbkJyM3AwMGVDb2N6dGRhbk1PU0dBUUxINmpqZ0pYZmljU0FtQ21BNkd2N3JoUHlFUw?oc=5) (Kuwait Times)
+- [Middle East tensions push Brent crude near $95, WTI nears $87 amid tanker attacks](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaEMzQVhVWHI4QU1BYWlsWkVtSFRTeFdxZEVQUG9PYWFBSFZqSEhpNGdkM1NLRzlWY3hybGRkUVRhamJIMDlGV3dpTHRJU1lBSkw0YU9LTnhuRFN0UjhPNmRacUMxYU9oNVBOcnRINnFfaTFaQmp6eG9xQ2NjR01ZT2YwZjZyVjJqLVlyd1dyUHdydjA1bFY4OVRzUWJwbnlpNUF0QzNoNFY1UQ?oc=5) (Crypto Briefing)
+- [Gasoline prices fall below $3.50 a gallon for first time since March](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRHpaNzhvLVFPQlhSR2kxM2hacGxic2dLZjhqTlpoSGtLaEdFUEI0X1praV9EV2pnZ0dtRy02VDVrZ3hpS1RIamh3OEZ3VWd4RUtqa1ZUSV9kLXRMVVVsQXNYMXFtV0dOSS04U3BPNW00b2VIcUhWSy1zZXloaVJFM1JVRElMa01nSXhzR2pvaVBjVEpHM1Vhd2ZzME84TFlfR2xvWXlmdXhrQzQ?oc=5) (New York Post)
+- [Japan Begins Phased Reduction of Gasoline Subsidies from Dec. 3; Regular Gas Price to Reach ¥175 Within the Month](https://news.google.com/rss/articles/CBMidkFVX3lxTE5zNnlPeDVtQkFkdkpwUjgtUFVwMEJ2OFQ5VFppekdPaHh4WFYyUGY5emtyNFVHRlZVVWMyeW5BRzg0RGhyU0JkZDU0MXpGd0o1TEhNZklObzZkaWhpZTdMQndHT0JxakREdnNwc3dkVERZRmstUVE?oc=5) (BigGo Finance)
 
 **From EIA**
 
+- [Nevada relies on neighboring states for its transport fuels](https://www.eia.gov/todayinenergy/detail.php?id=68546)
 - [Hawaii imports fuel to supplement its lone oil refinery](https://www.eia.gov/todayinenergy/detail.php?id=68545)
 - [California is a large and changing fuel market](https://www.eia.gov/todayinenergy/detail.php?id=68544)
-- [Global electricity generation more than doubled from 2000 to 2025](https://www.eia.gov/todayinenergy/detail.php?id=68525)
 
 <sub>Signals follow the rules tested in this repo. The backtest shows they are weak, so treat them as
 a description of the curve, not a recommendation. Not investment advice.</sub>
