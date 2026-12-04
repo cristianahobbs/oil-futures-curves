@@ -30,10 +30,10 @@ There is also a [Streamlit app](#curve-explorer-app) for looking at the curve on
 
 | | Front month | 12th month | Curve | Carry vs 5-year norm for December | Long only when backwardated | Carry long-short |
 |---|---|---|---|---|---|---|
-| WTI crude oil | $84.47 (Jan 2027) | $72.61 | backwardation (+17.5%) | +15.0% | long | long |
-| RBOB gasoline | $2.513 (Jan 2027) | $2.259 | contango (-51.5%) | -5.2% | flat | short |
-| Heating oil / ULSD | $3.583 (Jan 2027) | $3.061 | backwardation (+21.8%) | +5.8% | long | short |
-| Natural gas | $3.69 (Jan 2027) | $3.90 | backwardation (+174.9%) | +173.7% | long | long |
+| WTI crude oil | $83.07 (Jan 2027) | $71.58 | backwardation (+17.3%) | +14.8% | long | long |
+| RBOB gasoline | $2.459 (Jan 2027) | $2.212 | contango (-52.2%) | -5.9% | flat | short |
+| Heating oil / ULSD | $3.456 (Jan 2027) | $3.000 | backwardation (+19.6%) | +3.6% | long | short |
+| Natural gas | $3.55 (Jan 2027) | $3.89 | backwardation (+165.5%) | +164.4% | long | long |
 
 **Spot** (EIA, as of 01 Dec 2026). Brent trades $11.56 above WTI.
 
@@ -47,16 +47,14 @@ There is also a [Streamlit app](#curve-explorer-app) for looking at the curve on
 
 **Headlines**
 
-- [Truck stop company Pilot drove up California gas prices, state says](https://news.google.com/rss/articles/CBMigAFBVV95cUxPb09TMU9xbmZpV29Yd0I0V1UxNVZZOHFrT0dCeEhYTENxRHNZZHBDUG5fb0lZcnQwdThVMnVvZGtsdTlwY1ZhbTZEdHlSRGRSWkREbU9uYmZTRThqeXZtdTBsUE1ycXhmdE5HdHY3NHplZHlOYWV6YWNoYjY0Vi12QtIBhgFBVV95cUxNUVJrTjh6ZlVibjJSQzNNT1hNdGpqazBnaHYydVQ2MlYtaTRZekZBUWpLeUlDdkdPOVZoVzZYdm5oY1dJSVRPb3gyVThkMk1PRUdGR2taMHFpVm1ra0hwZy05cHFMWGVRRy1ISTJIQnFMcEFZNHVXUURRSVRJdWRTMjhrNVJLdw?oc=5) (NewsNation)
-- [Oil prices volatile after Gulf tanker attacks](https://news.google.com/rss/articles/CBMie0FVX3lxTE9BVGRSRjVudkxWWlBoNFJWd1BDbGhZMEdLZnBHc3pGb3o0X3VDSUp3Q0x0TXdBeFNwSDZqVWJ1YkdWVi1ldXF4VEZDUG1sSmtJVGlkOGtBRndIU18wcmFSMmdpZ3ppLS1jN1NsenlsZGhxWENQcVBselFCRQ?oc=5) (Ticker News)
-- [Oil Prices Rise Again After Tanker Mine Strikes Near Strait of Hormuz](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNEFJMmZ0TjZLRkNSWnhnS1FIN1hwQjBsTXdkR2xIM1JFVENFUGlZV24yeVQyYWhWdzl4X3VkZGY0aHdVYW5kdXluemZYX1Q3aFJHSG5RS2VlUTRLMUU1ZkZVMjBOT2FpY29zMjlBcURUZEhpb24zQklkTExwVmxWU1RPQUx1dTVyRVhsTGxIaHpEdkNmaklZU1NOZ3ZiOWVkZnhuZU8wSQ?oc=5) (Around Prague)
-- [Gas prices dip below $1 per litre in High River](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNHB4alJvcVhQaUhuU0xvbGt4MllfeHpiOGdCRFg1WlhySFJ0eGMwOGxHa3dZRlRtdVo0bjZadTVISjN2UC1fajdkUGRxOGhIdEtUTFk0ZXJncFJ6STk0WUJTSXpGYzVlN1U2dlNKY0dKQlNIQVJPZ1pic3V5N2l1Uy1WaXhCbG5JZXgw?oc=5) (HighRiverOnline)
-- [⛽Experts are predicting that fuel prices will drop again.
-
-#NewsForYou](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMklMVFlZelNvcEtXVEM2dmR6S1M5c2dOeGx5UldFVDR3OGhnUXNuZEt6NVFPSEk5dHJMbmFvaTRrYkI5RXBoMmtabVJhZ19fcjAyTDItS0VkWDFMN1JvNUpMa0VvV1NRWDBDMjRULXM4VEF2WE1hQTEtTk1MVHpmSjctS1FHVDNkZ0RuSVUtUTRaT0U1OUtvaUpSNnRNNXdzYldWT29xS2JKV0NHZGpZUW5iUUZ5UzB6OWdmY1Y0R085WUs3aVMtVE5qWHhCSXAzS1dn?oc=5) (Facebook)
-- [Gold rallies as cryptocurrencies slump, oil prices slide (GLD:NYSEARCA)](https://news.google.com/rss/articles/CBMimAFBVV95cUxOYTVzbWVpSW9yYUlpUldrUUEzYXo2Q2hlME44VnQtV1dfS1ZlU0hONGRFek00QXFRMFVrUFVDZXk1M3g2aXBJNXZYRXlKbzV5UVdTcTVGSlk2NEkyaGlVdmU0Z1IxaHV0ZzlfWDRQTWFad3ROMnhSa3NHMGpaVFE1RGtYRlpJUm9WdkZKQkZUVUhhLXRIOGZTWQ?oc=5) (Seeking Alpha)
-- [Russian Fuel Tankers Diverted After NJ Port Crackdown, Sherrill Says](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ1dLM2s0c1dIMkU4V3pULUpod3JSZDkzN1d6bzZnWjVWX2NwSVlkaTNyeElrUG9hTktlOTBvNWN1NTNLYWtNU2QtVjVMa2NjOXpKUHFOLVZKQ2Vpak5qSjNvNS1YYk5aVjRIS0RYWllaNVRtQ3NzcHFUamI1RVV4RGU0YTNjZ19fbzRwc0lsQ0dNcHItVFRLdXJWNDFtT20y?oc=5) (DailyVoice.com)
-- [Oil Prices Fall After Three Days Amid Overproduction Concerns; WTI Down 3%](https://news.google.com/rss/articles/CBMibkFVX3lxTFBXdmFtS0hKUmZKQjNUaVNVejdrdVo1OVdmdkxENkZXeXEwd0xFZHIySjZfV2kyNFA1MENGdmFZTWppZVBMQ0FrcUhYN01FTUwxcnVWajB0ZjRGNzFMNXRTcF9BcjRacWtuNXRNQi1R?oc=5) (news.sbs.co.kr)
+- [Crude markets ignore attacks, focus on surplus](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUXRKYzlSLU5FaXp3cG5NWEtNLUZaUjhuTUo4U3ZQR0ZtbmF5WWxMYWtwVlZvMlZ0MThiREdXNGJXQm0xSHo2Qks4M3VXdnRTT1VRLVJEN3VHdnpSUndQNFU2ZGFTRlZZN01mNkpvVDlYMFFNcmlBZzFNcFJzelhEalhneEdyd3NSUFFUSmN0eWNqVlR1VGF1cFZMNG5qQ3B0a2xlM3RRWk16VF9iZVJBdUhWR0NHU3lE?oc=5) (Oil & Gas Journal)
+- [Today's fuel prices (December 5): World oil prices continue to fall.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZGI1NGpVZHZJS0c5WXlzS2hCWlVSa2lRZ0gzY2EwVzFLbkh2RXFEc2JhOFJ6dUxydFB5RGVNVmZpdlZCVEk4d01mVFc2VXVXSmlrY1UtVEtlQ3J0dDJYX1Etc0VveWFkNTFqa29CajJZbXMydFQ4cHZmSkFxRm5TczZ2UHA5VWpy?oc=5) (Vietnam.vn)
+- [Risk-Off Sentiment and Global Glut Fears Pressure Crude Oil Prices](https://news.google.com/rss/articles/CBMimgFBVV95cUxPS2JkVFhKN2RRUlAzWHVpNks4ZWw4UVg1anpEOUhUMjFNTFpmQ0dSWUFrLWdwY3pHRzJJeUtmM3dqOUtqU1Noa1VmOUl1OUVnN05KZzZtcEhjUkN0ZXNncU1JRzZwSWRGMmR1dzRmSTBFczVlcXk2VmxTSnhJUk0yRFBxVjBNQ3JrdVU4eGNvd29MNHlKMU5HZ3Nn?oc=5) (Nasdaq)
+- [Oil Prices Fall Friday as U.S. Job Losses and Rising Inventories Fuel Oversupply Concerns — WTI Closes at $83.15, Brent at $91.63](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZ01BWE9VNTZ6c2tMdmpiX0hKWlpEcHlTZldMQ2tFRHdzTmQtOW1lRHc5Mk9CZkNfUlpqOHVjSXdzUjFYdE4wbnlCR3JkbExzakJ6TVExUEV5UTZpb1JheWJfNVhyOV9OOUFTTmVwc0N0QS0tTmZ6a0RVdGtQT1hyT0U5NVBPVVFjYmswUFZXZ1Nfck1zWVB6MnlOUVpYbXRyTnN1X0NoWmdVanh1bF81Zy1aWEhEcmQtOUZxdmI5VlloUzlUOWZsS3RfT1pwTFplaUExUGtBa010VGo3UG1kRmQ4RTEzUndMTXc?oc=5) (EnergyNow.com)
+- [(International Oil Prices) Brent Falls 1.4% to $91.63 as Oil Prices Extend Two-Day Slide](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IUW9BWkYxeElPUHRxLXF0MGxxa2lYMi0xZWdzaGtFOWxhZWVhTENScFRMb1ZnTV9FeHctMVQzYXhJeWVPZXl1NHJ2enZ4UldVc1llQWhNX1Y?oc=5) (파이낸셜뉴스)
+- [Fuel prices may jump to P3.50/L next week](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT1Q1OWJvR0xmQW5tSkFHSGJ3SjhVLWM0VlhYN3ItOHRGVHpfRUEydGd2dndRbm5MX0hEZFgwajkzcFliNlU4MHB2ak44UTJ2NUtCZ2FEWHJRVktidnVuX2QzcUJPZW5FUVdjTThnWm5YV0hLcFVtbDhMMGZRLUZCOEZQSktwRTlmZ0Nn0gGLAUFVX3lxTE1PVDU5Ym9HTGZBbm1KQUdIYndKOFUtYzRWWFg3ci04dEZUel9FQTJ0Z3Z2d1FubkxfSERkWDBqOTNwWWI2VTgwcHZqTjhRMnY1S0JnYURYclFWS2J2dW5fZDNxQk9lbkVRV2NNOGdablhXSEtwVW1sOEwwZlEtRkI4RlBKS3BFOWZnQ2c?oc=5) (Inquirer.net)
+- [Iowa fuel prices dropped 26 cents since last week](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdlNsTWxFc21wOFZ2cjI1Mmp6RHRJMTZza1V6RE5WWldEdFppajBwZ2docEl3bFpOcGpzSkNLRlR3cWxGNFFYZ054bElySzdUVzNYOFVGYlk4ZnN3VWVlUWx4REFGNGFlMG1XMkRXVG56M2xzbnVVWGJ2cms2eDh0MFNISXN0ZklZ?oc=5) (Business Record)
+- [Jonesboro Gas Prices Approach $3 Mark as Post-Thanksgiving Slide Continues](https://news.google.com/rss/articles/CBMitwFBVV95cUxQbFNfUHZzZ2Q3WWJPTkxDdHY5WnB4LVZYcV9ZRGxvWUo3bGhZWGJsaWd5MVg3RGRPOHU3Q1pOVGZhbTZEdFJhRzA2QXk3dk0zT0kzX1gwQlI1Z1NmQTRpTFRsakpaVEZNaVpXMXZqUk1tYVBpQmNoQnREZXdLOXRVREgydmZjUThJc0dpRHNmVUZKTTFOS1JTdU1SbmZheWFPY3RUYmhRdWVNNVNNanRRLXU3dWlWLXM?oc=5) (Jonesboro Right Now)
 
 **From EIA**
 
