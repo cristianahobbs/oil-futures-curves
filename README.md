@@ -23,17 +23,17 @@ There is also a [Streamlit app](#curve-explorer-app) for looking at the curve on
 ## Today
 
 <!-- today:start -->
-### Energy brief: Thursday 03 December 2026
+### Energy brief: Friday 04 December 2026
 
 **Curves and signals** (futures from Yahoo Finance; carry is the annualised slope between the 2nd and
 4th listed contracts, the same definition as the backtest)
 
 | | Front month | 12th month | Curve | Carry vs 5-year norm for December | Long only when backwardated | Carry long-short |
 |---|---|---|---|---|---|---|
-| WTI crude oil | $87.15 (Jan 2027) | $74.10 | backwardation (+18.9%) | +16.4% | long | long |
-| RBOB gasoline | $2.567 (Jan 2027) | $2.306 | contango (-50.2%) | -3.8% | flat | short |
-| Heating oil / ULSD | $3.743 (Jan 2027) | $3.169 | backwardation (+21.4%) | +5.4% | long | short |
-| Natural gas | $3.52 (Jan 2027) | $3.88 | backwardation (+165.9%) | +164.8% | long | long |
+| WTI crude oil | $84.47 (Jan 2027) | $72.61 | backwardation (+17.5%) | +15.0% | long | long |
+| RBOB gasoline | $2.513 (Jan 2027) | $2.259 | contango (-51.5%) | -5.2% | flat | short |
+| Heating oil / ULSD | $3.583 (Jan 2027) | $3.061 | backwardation (+21.8%) | +5.8% | long | short |
+| Natural gas | $3.69 (Jan 2027) | $3.90 | backwardation (+174.9%) | +173.7% | long | long |
 
 **Spot** (EIA, as of 01 Dec 2026). Brent trades $11.56 above WTI.
 
@@ -47,20 +47,22 @@ There is also a [Streamlit app](#curve-explorer-app) for looking at the curve on
 
 **Headlines**
 
-- [Will Oil Prices Keep Rising in December 2026?](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSjFZRS04RHpwNlE0Z1pxMXJUa1p4dUc1UXF0MXlkUFo0bElMcFZGR2JUM3UxMGdWTTN6dG9wSmYzaVF6TlE5LWl6c3hZYlVWN3JkaUhJX1VEMjlqb3ZsQ3ExMGk3Y0Z3U3hXN1Q2dC1UTmhjc1pYdU0zTEJ1MUVBc0FQSmVtWi1RdmljRVl6RWpSZw?oc=5) (Yahoo Finance)
-- [Gasoline Cracks: From Penthouse to Outhouse in Ten Weeks](https://news.google.com/rss/articles/CBMigwFBVV95cUxNX2h0R1llTWNoRE56T3R0RUttUnA1OGdheVpuZDNFSEROZnJoOUJvMTFuLS1QeUx4WmR4eWo3aTQ1SWRJWVNLYW41TGdwMjY4WENXTlV3R3BYTGFHS09DYzhrRVZRcnBvXzltVGxjNl9lV2NkRDF6c01FNE1NZThlNEFIdw?oc=5) (The Dark Side Of The Boom)
-- [Today's fuel prices (December 3rd): World oil prices rise, what will gasoline prices be like this afternoon?](https://news.google.com/rss/articles/CBMimwFBVV95cUxOU2Z3MFFOdm1RS2NTTlhGX3lHVnlsN3FmTGROMnZGeGdCWUJ2V0VaTC1kMnJ3cVJUZUtxcW5kYmRGMWo0dW5MeWpJSkQzX29qVXFtdUZjbE5jcUtQOTJ5UnlNWnpFY3d6TkhzdVFSd2NKaUJBdDYtVHA2UUFqZWtJZnByN0ZLczlOXzBkZVlnT3NkTUtTZWx5UWtaMA?oc=5) (Vietnam.vn)
-- [Gas prices drop during holiday season, but may slightly rise also](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNFQ4Qm1UUVA3WVdfbktoSExBdkc0MGd1TmlNUU9kalMtWjFUQVFkY3ZYdVFhMFRCWE9zWEJKVml1aWV1RlFqMmVTQ1laVnVJN2NoSUZJTF85czlVMzJrTElESEJUV2YyX0dmSzlpN3VVM3RPVWw0bkxjWlBlbTFWcFl1SFJzU0pmZXMxbFBBb2lHT0s2ZUJRZmRRUXlpQmZsRXZZaEVDY24tT3c?oc=5) (Ste. Genevieve Herald)
-- [If OPEC falls apart, who will manage the global oil market?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObGk5MVpDOUdXQmZ0MlFQRGhsVS1TLUZEbFBVNmRnVExxbEp3cWtJamlqME45c19SaDNDWHJrSHBBYnVBVGpZemFCSnpHTVhqT21BZTRHeTBERkhoTEhlZWRmQTBJYWJVZHd6UG5fZkN2MDhYb2kwV0o2YXMtVFN6TGI2LW0xTGllOXRYWUM2TlhEOWlRdWhlaGMxT3FKZ21rS0RzbGtyQlfSAawBQVVfeXFMT1dlQ0k0RlVhYkJqcTdvZXlWZEMtYVd4LVVYcW1nalhWa2JIcFJHdkR2bkNIOVN6VnlvQXZFVHZIbXdTREhoY1o5U3BSc05KeW83TGx1aVdXN1Jxc25rRWNRVF9Ed0lndklHWVhsNEd4ZWJMbnJtX1g1VG5QbkJyM3AwMGVDb2N6dGRhbk1PU0dBUUxINmpqZ0pYZmljU0FtQ21BNkd2N3JoUHlFUw?oc=5) (Kuwait Times)
-- [Middle East tensions push Brent crude near $95, WTI nears $87 amid tanker attacks](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaEMzQVhVWHI4QU1BYWlsWkVtSFRTeFdxZEVQUG9PYWFBSFZqSEhpNGdkM1NLRzlWY3hybGRkUVRhamJIMDlGV3dpTHRJU1lBSkw0YU9LTnhuRFN0UjhPNmRacUMxYU9oNVBOcnRINnFfaTFaQmp6eG9xQ2NjR01ZT2YwZjZyVjJqLVlyd1dyUHdydjA1bFY4OVRzUWJwbnlpNUF0QzNoNFY1UQ?oc=5) (Crypto Briefing)
-- [Gasoline prices fall below $3.50 a gallon for first time since March](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRHpaNzhvLVFPQlhSR2kxM2hacGxic2dLZjhqTlpoSGtLaEdFUEI0X1praV9EV2pnZ0dtRy02VDVrZ3hpS1RIamh3OEZ3VWd4RUtqa1ZUSV9kLXRMVVVsQXNYMXFtV0dOSS04U3BPNW00b2VIcUhWSy1zZXloaVJFM1JVRElMa01nSXhzR2pvaVBjVEpHM1Vhd2ZzME84TFlfR2xvWXlmdXhrQzQ?oc=5) (New York Post)
-- [Japan Begins Phased Reduction of Gasoline Subsidies from Dec. 3; Regular Gas Price to Reach ¥175 Within the Month](https://news.google.com/rss/articles/CBMidkFVX3lxTE5zNnlPeDVtQkFkdkpwUjgtUFVwMEJ2OFQ5VFppekdPaHh4WFYyUGY5emtyNFVHRlZVVWMyeW5BRzg0RGhyU0JkZDU0MXpGd0o1TEhNZklObzZkaWhpZTdMQndHT0JxakREdnNwc3dkVERZRmstUVE?oc=5) (BigGo Finance)
+- [Truck stop company Pilot drove up California gas prices, state says](https://news.google.com/rss/articles/CBMigAFBVV95cUxPb09TMU9xbmZpV29Yd0I0V1UxNVZZOHFrT0dCeEhYTENxRHNZZHBDUG5fb0lZcnQwdThVMnVvZGtsdTlwY1ZhbTZEdHlSRGRSWkREbU9uYmZTRThqeXZtdTBsUE1ycXhmdE5HdHY3NHplZHlOYWV6YWNoYjY0Vi12QtIBhgFBVV95cUxNUVJrTjh6ZlVibjJSQzNNT1hNdGpqazBnaHYydVQ2MlYtaTRZekZBUWpLeUlDdkdPOVZoVzZYdm5oY1dJSVRPb3gyVThkMk1PRUdGR2taMHFpVm1ra0hwZy05cHFMWGVRRy1ISTJIQnFMcEFZNHVXUURRSVRJdWRTMjhrNVJLdw?oc=5) (NewsNation)
+- [Oil prices volatile after Gulf tanker attacks](https://news.google.com/rss/articles/CBMie0FVX3lxTE9BVGRSRjVudkxWWlBoNFJWd1BDbGhZMEdLZnBHc3pGb3o0X3VDSUp3Q0x0TXdBeFNwSDZqVWJ1YkdWVi1ldXF4VEZDUG1sSmtJVGlkOGtBRndIU18wcmFSMmdpZ3ppLS1jN1NsenlsZGhxWENQcVBselFCRQ?oc=5) (Ticker News)
+- [Oil Prices Rise Again After Tanker Mine Strikes Near Strait of Hormuz](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNEFJMmZ0TjZLRkNSWnhnS1FIN1hwQjBsTXdkR2xIM1JFVENFUGlZV24yeVQyYWhWdzl4X3VkZGY0aHdVYW5kdXluemZYX1Q3aFJHSG5RS2VlUTRLMUU1ZkZVMjBOT2FpY29zMjlBcURUZEhpb24zQklkTExwVmxWU1RPQUx1dTVyRVhsTGxIaHpEdkNmaklZU1NOZ3ZiOWVkZnhuZU8wSQ?oc=5) (Around Prague)
+- [Gas prices dip below $1 per litre in High River](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNHB4alJvcVhQaUhuU0xvbGt4MllfeHpiOGdCRFg1WlhySFJ0eGMwOGxHa3dZRlRtdVo0bjZadTVISjN2UC1fajdkUGRxOGhIdEtUTFk0ZXJncFJ6STk0WUJTSXpGYzVlN1U2dlNKY0dKQlNIQVJPZ1pic3V5N2l1Uy1WaXhCbG5JZXgw?oc=5) (HighRiverOnline)
+- [⛽Experts are predicting that fuel prices will drop again.
+
+#NewsForYou](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMklMVFlZelNvcEtXVEM2dmR6S1M5c2dOeGx5UldFVDR3OGhnUXNuZEt6NVFPSEk5dHJMbmFvaTRrYkI5RXBoMmtabVJhZ19fcjAyTDItS0VkWDFMN1JvNUpMa0VvV1NRWDBDMjRULXM4VEF2WE1hQTEtTk1MVHpmSjctS1FHVDNkZ0RuSVUtUTRaT0U1OUtvaUpSNnRNNXdzYldWT29xS2JKV0NHZGpZUW5iUUZ5UzB6OWdmY1Y0R085WUs3aVMtVE5qWHhCSXAzS1dn?oc=5) (Facebook)
+- [Gold rallies as cryptocurrencies slump, oil prices slide (GLD:NYSEARCA)](https://news.google.com/rss/articles/CBMimAFBVV95cUxOYTVzbWVpSW9yYUlpUldrUUEzYXo2Q2hlME44VnQtV1dfS1ZlU0hONGRFek00QXFRMFVrUFVDZXk1M3g2aXBJNXZYRXlKbzV5UVdTcTVGSlk2NEkyaGlVdmU0Z1IxaHV0ZzlfWDRQTWFad3ROMnhSa3NHMGpaVFE1RGtYRlpJUm9WdkZKQkZUVUhhLXRIOGZTWQ?oc=5) (Seeking Alpha)
+- [Russian Fuel Tankers Diverted After NJ Port Crackdown, Sherrill Says](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ1dLM2s0c1dIMkU4V3pULUpod3JSZDkzN1d6bzZnWjVWX2NwSVlkaTNyeElrUG9hTktlOTBvNWN1NTNLYWtNU2QtVjVMa2NjOXpKUHFOLVZKQ2Vpak5qSjNvNS1YYk5aVjRIS0RYWllaNVRtQ3NzcHFUamI1RVV4RGU0YTNjZ19fbzRwc0lsQ0dNcHItVFRLdXJWNDFtT20y?oc=5) (DailyVoice.com)
+- [Oil Prices Fall After Three Days Amid Overproduction Concerns; WTI Down 3%](https://news.google.com/rss/articles/CBMibkFVX3lxTFBXdmFtS0hKUmZKQjNUaVNVejdrdVo1OVdmdkxENkZXeXEwd0xFZHIySjZfV2kyNFA1MENGdmFZTWppZVBMQ0FrcUhYN01FTUwxcnVWajB0ZjRGNzFMNXRTcF9BcjRacWtuNXRNQi1R?oc=5) (news.sbs.co.kr)
 
 **From EIA**
 
+- [Natural gas generation set summer record as renewables gained market share](https://www.eia.gov/todayinenergy/detail.php?id=68564)
 - [Nevada relies on neighboring states for its transport fuels](https://www.eia.gov/todayinenergy/detail.php?id=68546)
 - [Hawaii imports fuel to supplement its lone oil refinery](https://www.eia.gov/todayinenergy/detail.php?id=68545)
-- [California is a large and changing fuel market](https://www.eia.gov/todayinenergy/detail.php?id=68544)
 
 <sub>Signals follow the rules tested in this repo. The backtest shows they are weak, so treat them as
 a description of the curve, not a recommendation. Not investment advice.</sub>
