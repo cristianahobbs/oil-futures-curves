@@ -23,17 +23,17 @@ There is also a [Streamlit app](#curve-explorer-app) for looking at the curve on
 ## Today
 
 <!-- today:start -->
-### Energy brief: Friday 04 December 2026
+### Energy brief: Monday 07 December 2026
 
 **Curves and signals** (futures from Yahoo Finance; carry is the annualised slope between the 2nd and
 4th listed contracts, the same definition as the backtest)
 
 | | Front month | 12th month | Curve | Carry vs 5-year norm for December | Long only when backwardated | Carry long-short |
 |---|---|---|---|---|---|---|
-| WTI crude oil | $83.07 (Jan 2027) | $71.58 | backwardation (+17.3%) | +14.8% | long | long |
-| RBOB gasoline | $2.459 (Jan 2027) | $2.212 | contango (-52.2%) | -5.9% | flat | short |
-| Heating oil / ULSD | $3.456 (Jan 2027) | $3.000 | backwardation (+19.6%) | +3.6% | long | short |
-| Natural gas | $3.55 (Jan 2027) | $3.89 | backwardation (+165.5%) | +164.4% | long | long |
+| WTI crude oil | $81.22 (Jan 2027) | $71.44 | backwardation (+14.1%) | +11.6% | long | long |
+| RBOB gasoline | $2.429 (Jan 2027) | $2.179 | contango (-52.1%) | -5.7% | flat | short |
+| Heating oil / ULSD | $3.356 (Jan 2027) | $2.972 | backwardation (+18.1%) | +2.1% | long | short |
+| Natural gas | $3.50 (Jan 2027) | $3.87 | backwardation (+168.3%) | +167.1% | long | long |
 
 **Spot** (EIA, as of 01 Dec 2026). Brent trades $11.56 above WTI.
 
@@ -47,20 +47,20 @@ There is also a [Streamlit app](#curve-explorer-app) for looking at the curve on
 
 **Headlines**
 
-- [Crude markets ignore attacks, focus on surplus](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUXRKYzlSLU5FaXp3cG5NWEtNLUZaUjhuTUo4U3ZQR0ZtbmF5WWxMYWtwVlZvMlZ0MThiREdXNGJXQm0xSHo2Qks4M3VXdnRTT1VRLVJEN3VHdnpSUndQNFU2ZGFTRlZZN01mNkpvVDlYMFFNcmlBZzFNcFJzelhEalhneEdyd3NSUFFUSmN0eWNqVlR1VGF1cFZMNG5qQ3B0a2xlM3RRWk16VF9iZVJBdUhWR0NHU3lE?oc=5) (Oil & Gas Journal)
-- [Today's fuel prices (December 5): World oil prices continue to fall.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZGI1NGpVZHZJS0c5WXlzS2hCWlVSa2lRZ0gzY2EwVzFLbkh2RXFEc2JhOFJ6dUxydFB5RGVNVmZpdlZCVEk4d01mVFc2VXVXSmlrY1UtVEtlQ3J0dDJYX1Etc0VveWFkNTFqa29CajJZbXMydFQ4cHZmSkFxRm5TczZ2UHA5VWpy?oc=5) (Vietnam.vn)
-- [Risk-Off Sentiment and Global Glut Fears Pressure Crude Oil Prices](https://news.google.com/rss/articles/CBMimgFBVV95cUxPS2JkVFhKN2RRUlAzWHVpNks4ZWw4UVg1anpEOUhUMjFNTFpmQ0dSWUFrLWdwY3pHRzJJeUtmM3dqOUtqU1Noa1VmOUl1OUVnN05KZzZtcEhjUkN0ZXNncU1JRzZwSWRGMmR1dzRmSTBFczVlcXk2VmxTSnhJUk0yRFBxVjBNQ3JrdVU4eGNvd29MNHlKMU5HZ3Nn?oc=5) (Nasdaq)
-- [Oil Prices Fall Friday as U.S. Job Losses and Rising Inventories Fuel Oversupply Concerns — WTI Closes at $83.15, Brent at $91.63](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZ01BWE9VNTZ6c2tMdmpiX0hKWlpEcHlTZldMQ2tFRHdzTmQtOW1lRHc5Mk9CZkNfUlpqOHVjSXdzUjFYdE4wbnlCR3JkbExzakJ6TVExUEV5UTZpb1JheWJfNVhyOV9OOUFTTmVwc0N0QS0tTmZ6a0RVdGtQT1hyT0U5NVBPVVFjYmswUFZXZ1Nfck1zWVB6MnlOUVpYbXRyTnN1X0NoWmdVanh1bF81Zy1aWEhEcmQtOUZxdmI5VlloUzlUOWZsS3RfT1pwTFplaUExUGtBa010VGo3UG1kRmQ4RTEzUndMTXc?oc=5) (EnergyNow.com)
-- [(International Oil Prices) Brent Falls 1.4% to $91.63 as Oil Prices Extend Two-Day Slide](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IUW9BWkYxeElPUHRxLXF0MGxxa2lYMi0xZWdzaGtFOWxhZWVhTENScFRMb1ZnTV9FeHctMVQzYXhJeWVPZXl1NHJ2enZ4UldVc1llQWhNX1Y?oc=5) (파이낸셜뉴스)
-- [Fuel prices may jump to P3.50/L next week](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT1Q1OWJvR0xmQW5tSkFHSGJ3SjhVLWM0VlhYN3ItOHRGVHpfRUEydGd2dndRbm5MX0hEZFgwajkzcFliNlU4MHB2ak44UTJ2NUtCZ2FEWHJRVktidnVuX2QzcUJPZW5FUVdjTThnWm5YV0hLcFVtbDhMMGZRLUZCOEZQSktwRTlmZ0Nn0gGLAUFVX3lxTE1PVDU5Ym9HTGZBbm1KQUdIYndKOFUtYzRWWFg3ci04dEZUel9FQTJ0Z3Z2d1FubkxfSERkWDBqOTNwWWI2VTgwcHZqTjhRMnY1S0JnYURYclFWS2J2dW5fZDNxQk9lbkVRV2NNOGdablhXSEtwVW1sOEwwZlEtRkI4RlBKS3BFOWZnQ2c?oc=5) (Inquirer.net)
-- [Iowa fuel prices dropped 26 cents since last week](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdlNsTWxFc21wOFZ2cjI1Mmp6RHRJMTZza1V6RE5WWldEdFppajBwZ2docEl3bFpOcGpzSkNLRlR3cWxGNFFYZ054bElySzdUVzNYOFVGYlk4ZnN3VWVlUWx4REFGNGFlMG1XMkRXVG56M2xzbnVVWGJ2cms2eDh0MFNISXN0ZklZ?oc=5) (Business Record)
-- [Jonesboro Gas Prices Approach $3 Mark as Post-Thanksgiving Slide Continues](https://news.google.com/rss/articles/CBMitwFBVV95cUxQbFNfUHZzZ2Q3WWJPTkxDdHY5WnB4LVZYcV9ZRGxvWUo3bGhZWGJsaWd5MVg3RGRPOHU3Q1pOVGZhbTZEdFJhRzA2QXk3dk0zT0kzX1gwQlI1Z1NmQTRpTFRsakpaVEZNaVpXMXZqUk1tYVBpQmNoQnREZXdLOXRVREgydmZjUThJc0dpRHNmVUZKTTFOS1JTdU1SbmZheWFPY3RUYmhRdWVNNVNNanRRLXU3dWlWLXM?oc=5) (Jonesboro Right Now)
+- [Gas prices continue to fall](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaHI2UWpHQzVQelh2aWY1LTFVRG5aTlhnN1Vlc3kzeUlYamY1YkJwQmdGb1N2aVJnNlg2N25CdVduVzlpa2dlMGthQkYxMFp5SEVlZXVMUTNpd0dUQ2tNZUIzaEpwdURORVg5ak5lbDRITVJZRHJiOGlDVGZhOWlqUEhfY2RnLXJuVWNDV2ZWNEg4TmJDeDhjRHc4WEdwWEw3NHU3UWZNbHdHc0x2T0RWTFhOb1R5clZ0Z0VLSTFMX0RCX2pJUUF6NFVKNVVMdEFsZFE?oc=5) (Daily Gate City)
+- [Oil prices fall nearly 2% as surplus outlook limits gains](https://news.google.com/rss/articles/CBMimwFBVV95cUxOZnZzREFLVUU2QkFWRlhzUkdCVExwOFZYUDhGRFluc19JbHpVQThmX0ozUWtSNnR3a3ZJM3M5S2x2STMyV2l2bW9rdGllaVVwUXJTRlFlQ1lmZlg5YWdHMXJnb0p5WkRHbHZLd1lWNzlnVXc1dk5Tekdta1RNZ2ZUQjQ4Z001TGlQeFlpZkdaNHpzODBncVNmQUQ1OA?oc=5) (Finance & Commerce)
+- [Some Holiday Cheer! Idaho Gas Prices Drop 21 Cents to Match National Average at $3.47 per Gallon](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQ2MxaXA1b3FwNWZkLU1OWlhBWkh5dzdvaWNMUzcxbGIzV1FqLVZoRTdURXdBb2Q4WjZWUG5DNTBSWTdaNFFGSFAzcHVGR3VXZkRNZlhuQlBCUmI4d0VKX1U4bmpUSlhnaWdXWVROc0htOUcxNVAtQi1HYXlpeFJRb3VCOWdyTTBnb3kxYnZyZHY1bE5GUXBOaFJZLU8yRTJHZ1NrS0hoMV9MTWZxbmZmd3BGV04wNTlSZDYxZ1d3b2VQZ0VhSUFIYUdXZHh0MUxYSGc?oc=5) (Big Country News |)
+- [Grain Prices Fall as Soybean Oil Slumps and Cattle Rebound](https://news.google.com/rss/articles/CBMitgFBVV95cUxOb2RzdUQwazN4RURYZlhRb3J5YmtURUNKMmxRaWxXcEhYam5JYjRtTjMyOE5OS2VjRy1rY1oxc0RRVmZjMjJFdUpEMEhHTXpCbHdYQUMyNkxpOU5pemczTFNSMjdFT19NRXlUeHgyS243ODZJNEtzQkg2U0hqbkRhc0NDQ3NKakdFQnBHeW83M0l6VVh2bi1Eb2JnLVlYSF9LcHU1SzBub0Rzck45bmo0NDdtS2pBZw?oc=5) (AgroLatam)
+- [Gasoline prices drop 30 cents a gallon](https://news.google.com/rss/articles/CBMie0FVX3lxTFBLbzNnbFVoZzU3VEV1cXcxcW02UzRNRGpMSzFwTHdhUTBOd3B3YktkTUE0bkc4THc1RW1pNGJfcGpfVmRMNUhFQzhza05IY0cwMmE1Nm1tVXcxcTNoT0FxOHJveDh3QkwzN3lGWUFqQ2FRSHNlRlBkUHRUdw?oc=5) (CSP Daily News)
+- [Risk-Off Sentiment in Asset Markets Pressures Crude Oil Prices](https://news.google.com/rss/articles/CBMikAFBVV95cUxOYS1Ydy14Z1FaNENaWjdhdUhIbFhlVDEtcTFLdDh6OVVnM1JTcDk0M2t1bGw5bXlGNW5Mc3RIdi0xb0RDdEJMaWJ4X092aGpzejU4NWJjSnRTMEF5WUhHdnZXazZrWkF3d1VMWkF5Q0hVMnFrcFFLOE5pRnRubXRlVFVra3pFVkhEQXhmT2RkZ2I?oc=5) (Nasdaq)
+- [Bradford gas prices fall, lag regional declines](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSEF6VGQ1OXFvQmpKel9udVB1WFFKNWNLQThhUzBLNjE3aFBYSk5rbDgzOFYzY3U1UlFkMVk1VzZneXdaSG1hbVFJTjAzY1ZZaWFUQzRaXzVwOWRzeUd0VDFab3pqU0RoVUpHc2d3NWM4cEZ5VjZZQ1BJVUhZTFVDTTdnVk10U2hGbkNKdlAxYw?oc=5) (The Bradford Era)
+- [Why diesel prices are finally coming down from a historical high](https://news.google.com/rss/articles/CBMipgFBVV95cUxORmF1UzRxQllId2hLR3h2dVVMNFV3aGVtR2VxVHJjdHduNTdwWk5DSWM1cDUxTmhjclRWWWt3R2t5cmVQcEpNblRvdFJGV25EeUlrX0cyd1R6TWZ0bU1FV2ZrYWdOa2Z6UVc0LUpWSFNTcS1odloxLV9sVGEzM0l6V3lwOWlYLW1WbmFSMThlTmkyV3hSLXVlWE9PTDNuUVc3eEJ4alpn?oc=5) (www.marketplace.org)
 
 **From EIA**
 
+- [Pacific Northwest refineries supply transportation fuel across the West Coast](https://www.eia.gov/todayinenergy/detail.php?id=68584)
 - [Natural gas generation set summer record as renewables gained market share](https://www.eia.gov/todayinenergy/detail.php?id=68564)
 - [Nevada relies on neighboring states for its transport fuels](https://www.eia.gov/todayinenergy/detail.php?id=68546)
-- [Hawaii imports fuel to supplement its lone oil refinery](https://www.eia.gov/todayinenergy/detail.php?id=68545)
 
 <sub>Signals follow the rules tested in this repo. The backtest shows they are weak, so treat them as
 a description of the curve, not a recommendation. Not investment advice.</sub>
