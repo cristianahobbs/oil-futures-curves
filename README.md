@@ -23,17 +23,17 @@ There is also a [Streamlit app](#curve-explorer-app) for looking at the curve on
 ## Today
 
 <!-- today:start -->
-### Energy brief: Monday 07 December 2026
+### Energy brief: Wednesday 09 December 2026
 
 **Curves and signals** (futures from Yahoo Finance; carry is the annualised slope between the 2nd and
 4th listed contracts, the same definition as the backtest)
 
 | | Front month | 12th month | Curve | Carry vs 5-year norm for December | Long only when backwardated | Carry long-short |
 |---|---|---|---|---|---|---|
-| WTI crude oil | $81.22 (Jan 2027) | $71.44 | backwardation (+14.1%) | +11.6% | long | long |
-| RBOB gasoline | $2.429 (Jan 2027) | $2.179 | contango (-52.1%) | -5.7% | flat | short |
-| Heating oil / ULSD | $3.356 (Jan 2027) | $2.972 | backwardation (+18.1%) | +2.1% | long | short |
-| Natural gas | $3.50 (Jan 2027) | $3.87 | backwardation (+168.3%) | +167.1% | long | long |
+| WTI crude oil | $81.93 (Jan 2027) | $71.74 | backwardation (+14.5%) | +12.0% | long | long |
+| RBOB gasoline | $2.484 (Jan 2027) | $2.204 | contango (-51.4%) | -5.1% | flat | short |
+| Heating oil / ULSD | $3.385 (Jan 2027) | $2.985 | backwardation (+17.6%) | +1.6% | long | short |
+| Natural gas | $3.61 (Jan 2027) | $3.95 | backwardation (+165.5%) | +164.4% | long | long |
 
 **Spot** (EIA, as of 01 Dec 2026). Brent trades $11.56 above WTI.
 
@@ -47,20 +47,20 @@ There is also a [Streamlit app](#curve-explorer-app) for looking at the curve on
 
 **Headlines**
 
-- [Gas prices continue to fall](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaHI2UWpHQzVQelh2aWY1LTFVRG5aTlhnN1Vlc3kzeUlYamY1YkJwQmdGb1N2aVJnNlg2N25CdVduVzlpa2dlMGthQkYxMFp5SEVlZXVMUTNpd0dUQ2tNZUIzaEpwdURORVg5ak5lbDRITVJZRHJiOGlDVGZhOWlqUEhfY2RnLXJuVWNDV2ZWNEg4TmJDeDhjRHc4WEdwWEw3NHU3UWZNbHdHc0x2T0RWTFhOb1R5clZ0Z0VLSTFMX0RCX2pJUUF6NFVKNVVMdEFsZFE?oc=5) (Daily Gate City)
-- [Oil prices fall nearly 2% as surplus outlook limits gains](https://news.google.com/rss/articles/CBMimwFBVV95cUxOZnZzREFLVUU2QkFWRlhzUkdCVExwOFZYUDhGRFluc19JbHpVQThmX0ozUWtSNnR3a3ZJM3M5S2x2STMyV2l2bW9rdGllaVVwUXJTRlFlQ1lmZlg5YWdHMXJnb0p5WkRHbHZLd1lWNzlnVXc1dk5Tekdta1RNZ2ZUQjQ4Z001TGlQeFlpZkdaNHpzODBncVNmQUQ1OA?oc=5) (Finance & Commerce)
-- [Some Holiday Cheer! Idaho Gas Prices Drop 21 Cents to Match National Average at $3.47 per Gallon](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQ2MxaXA1b3FwNWZkLU1OWlhBWkh5dzdvaWNMUzcxbGIzV1FqLVZoRTdURXdBb2Q4WjZWUG5DNTBSWTdaNFFGSFAzcHVGR3VXZkRNZlhuQlBCUmI4d0VKX1U4bmpUSlhnaWdXWVROc0htOUcxNVAtQi1HYXlpeFJRb3VCOWdyTTBnb3kxYnZyZHY1bE5GUXBOaFJZLU8yRTJHZ1NrS0hoMV9MTWZxbmZmd3BGV04wNTlSZDYxZ1d3b2VQZ0VhSUFIYUdXZHh0MUxYSGc?oc=5) (Big Country News |)
-- [Grain Prices Fall as Soybean Oil Slumps and Cattle Rebound](https://news.google.com/rss/articles/CBMitgFBVV95cUxOb2RzdUQwazN4RURYZlhRb3J5YmtURUNKMmxRaWxXcEhYam5JYjRtTjMyOE5OS2VjRy1rY1oxc0RRVmZjMjJFdUpEMEhHTXpCbHdYQUMyNkxpOU5pemczTFNSMjdFT19NRXlUeHgyS243ODZJNEtzQkg2U0hqbkRhc0NDQ3NKakdFQnBHeW83M0l6VVh2bi1Eb2JnLVlYSF9LcHU1SzBub0Rzck45bmo0NDdtS2pBZw?oc=5) (AgroLatam)
-- [Gasoline prices drop 30 cents a gallon](https://news.google.com/rss/articles/CBMie0FVX3lxTFBLbzNnbFVoZzU3VEV1cXcxcW02UzRNRGpMSzFwTHdhUTBOd3B3YktkTUE0bkc4THc1RW1pNGJfcGpfVmRMNUhFQzhza05IY0cwMmE1Nm1tVXcxcTNoT0FxOHJveDh3QkwzN3lGWUFqQ2FRSHNlRlBkUHRUdw?oc=5) (CSP Daily News)
-- [Risk-Off Sentiment in Asset Markets Pressures Crude Oil Prices](https://news.google.com/rss/articles/CBMikAFBVV95cUxOYS1Ydy14Z1FaNENaWjdhdUhIbFhlVDEtcTFLdDh6OVVnM1JTcDk0M2t1bGw5bXlGNW5Mc3RIdi0xb0RDdEJMaWJ4X092aGpzejU4NWJjSnRTMEF5WUhHdnZXazZrWkF3d1VMWkF5Q0hVMnFrcFFLOE5pRnRubXRlVFVra3pFVkhEQXhmT2RkZ2I?oc=5) (Nasdaq)
-- [Bradford gas prices fall, lag regional declines](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSEF6VGQ1OXFvQmpKel9udVB1WFFKNWNLQThhUzBLNjE3aFBYSk5rbDgzOFYzY3U1UlFkMVk1VzZneXdaSG1hbVFJTjAzY1ZZaWFUQzRaXzVwOWRzeUd0VDFab3pqU0RoVUpHc2d3NWM4cEZ5VjZZQ1BJVUhZTFVDTTdnVk10U2hGbkNKdlAxYw?oc=5) (The Bradford Era)
-- [Why diesel prices are finally coming down from a historical high](https://news.google.com/rss/articles/CBMipgFBVV95cUxORmF1UzRxQllId2hLR3h2dVVMNFV3aGVtR2VxVHJjdHduNTdwWk5DSWM1cDUxTmhjclRWWWt3R2t5cmVQcEpNblRvdFJGV25EeUlrX0cyd1R6TWZ0bU1FV2ZrYWdOa2Z6UVc0LUpWSFNTcS1odloxLV9sVGEzM0l6V3lwOWlYLW1WbmFSMThlTmkyV3hSLXVlWE9PTDNuUVc3eEJ4alpn?oc=5) (www.marketplace.org)
+- [Palm Oil Prices Ease in Malaysia, 9 Dec 2026](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU25RRGNHbkZLVzVHSUZ2bk14YTMtamxkUGRZNXFJV0NMbkFDS0VlMXdla09SRC1kNGhSUklkZFdCb0puMDdfa1FPV3UyQ1AzUmZVVVJmWGtOWWpJWUtRbkxhV21oQzctNy0zWFRlSmRkMjdqbXBRT0YxQ284WnF1Q0pRWjdRbEx0YW41bEJHeFNWTlJYbmlMaXFRS3pZRTVPSjZGVHg3cDJTUQ?oc=5) (CMB News)
+- [Global Oil Prices Fall as US Crude Inventories Rise](https://news.google.com/rss/articles/CBMie0FVX3lxTE1Dcy1qU21tbF9RQmtrMDVpQ2tnUmFiallfWUoydGlSUXZyTDYwQTFTQlZydVlPTTZsa3MtU1NXMlZWUXFDY2RSQ1NDeWt5VXN3ejlZWGtEOWxDWWFpMjB0VllNWTFEYjZJYXk0bWpzQXV4Z0NQbEFfdnFUcw?oc=5) (8AM Media)
+- [Rupee rises 3 paise to 92.61 against dollar as crude oil prices soften, yields slip](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQUxzczhNN2oyN2ktWmlYLWNQbW9MelQtdVVYb045UG5EcGxnZTV4RzBSYmJ5QWtHbWpTVzJNS2xPMXNKSkQweDJNRFVFbmNGU1h1bVQzSU96cmtIbFpXUW5YSUZtT0Zkek92YXNDTDJDT2VIWHk0N0N5NTc2dmlTRXZLMV96am5xdnlJWTU1S2dJVWxBNUxRWEUyVTZ3OTVUVHdXelZUTDVzMVlzWVpxTXJ1RXFlV09hdG5fMDF2T0k1NGxOTFA1SURIdWxjVGcxanR4aF9NSGNmNHUweHBsaWxXTzNyRzZqNDQ1VVpvaEpXWjgydzB5SHhqWV_SAYICQVVfeXFMTmZqRDBSQkdmMDNObGVDYVhSWFA0MnBmX010bERwckw2MGp4Sm9nSjgtdWZTSmdyU3ZPbHYtazBRMkN0M1FPUjFENmJZQXJHbWxPVEIxUjNydi1wUndCRHFTVTdQNWpVSTFQaktjc1BPY1ZGcnlpWkZYX0NJR2dhYTl0SjVyclk0X295UVh0dXVkTXI0VGFzR2htNkxjTG1idl8tTzZBdWhKVDBma1YteFdXMVRhMjlUdjBXZGZTeUt4TVJudW5uTTA3Nk9BWGZoUWNxQ0FDbUxza2RCWC1IWi1aM0d5UWRVYWEyT21YWjExaDZzVjg0dWx5MHNDTk5UMlJ3?oc=5) (The Times of India)
+- [Oil prices rise in global markets](https://news.google.com/rss/articles/CBMihAFBVV95cUxQeVZyVTd2dVZOb3dCc2FaWTY5NVdlQzRjRkNfSGF3dVczRndrS3Z2bk83OXhyLTRkcEJpTWxkMl9uU19zOXRXUlN0RlY3ZWhRRk5JZ0Z0STdmLTRKb3JEMVFIRGx0RlotaXA4Vk00RHAtTmJlTVg3ODQzVFp2MXhOeUx0X00?oc=5) (Apa.az)
+- [Oil Prices Fall as US Crude and Gasoline Stocks Rise...](https://news.google.com/rss/articles/CBMiogFBVV95cUxNcnMwWWFYaU9NcDRvWVpnd3Y4T2E4QTRxZzJTSWt4Vmd6WG9pVUJreVBJQWkxTHRpZllYYzR3ZWhOaWpySzBjaERZQll1bEY0aUNqYXlNUGpUOWViNVdfZDdqVDdaWl83MTJydFU3cDJQckpLY0JkMlVyVkxiNkdIelFjUk1CYkt2R3F2QlY0d0FXcFRqZmQ4VG1EdDJTbTBSaEE?oc=5) (Jordan News)
+- [Don’t Count on Oil Prices to Restrain Inflation](https://news.google.com/rss/articles/CBMipwFBVV95cUxQem55MnN1SG9qeHJlbU9IVXljX1J1WlJrTGQ3eFR4NEVBM3JTTTctSTRubVpobnBzcGhGYUJKZFpqMC1PWVVKMmVRbjFwYklFSUFTZWYxZWFOODdCa29haExDUkRnNnptVGtmdmtPYnk2VS1jZUx3U1diblZWc3dBLTA1NjFFQm1IZXVYM2ZPQld0bHczdTQwcWtWbXdWclVhSUZoWWc4SQ?oc=5) (Bloomberg)
+- [Oil Prices Today, Dec 9, 2026: Brent Falls 0.3%, WTI at $82](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQ0hqWGNmSWZfVEIyTzRORmVtTDZQU3pkY1VGYmFFUHEzdXRzeWR0Y1N2Y1pVV3hyc3VCQmdkcnBNYmM1SFAxRVNzMHA3SUpibGFnNXE1bVhxZTM2X1U1TzNQRTJHZEotTXFfZThXZ0RhM2M4bl94WjlvYkhQelZaLWE5alJQRVE4TWZMT3BQY0xtWE1taFZORUtGNFA3eGctZFJ6ME1jMUpLWUJrZkRmeG8xc0NRMjl5ejNfLUJjMm9qMmlocFdYalhrZXZMMFNRSUNLM3RSTi1JX1hXam42RXo1cWdVeWkxVHc?oc=5) (HDFC Sky)
+- [Oil prices inch up amid shipping risks, even as US crude stocks rise](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5) (Reuters)
 
 **From EIA**
 
+- [Without any operating refineries, Arizona's fuel market depends on interstate deliveries](https://www.eia.gov/todayinenergy/detail.php?id=68584)
 - [Pacific Northwest refineries supply transportation fuel across the West Coast](https://www.eia.gov/todayinenergy/detail.php?id=68584)
 - [Natural gas generation set summer record as renewables gained market share](https://www.eia.gov/todayinenergy/detail.php?id=68564)
-- [Nevada relies on neighboring states for its transport fuels](https://www.eia.gov/todayinenergy/detail.php?id=68546)
 
 <sub>Signals follow the rules tested in this repo. The backtest shows they are weak, so treat them as
 a description of the curve, not a recommendation. Not investment advice.</sub>
