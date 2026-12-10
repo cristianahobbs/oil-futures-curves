@@ -23,44 +23,44 @@ There is also a [Streamlit app](#curve-explorer-app) for looking at the curve on
 ## Today
 
 <!-- today:start -->
-### Energy brief: Wednesday 09 December 2026
+### Energy brief: Thursday 10 December 2026
 
 **Curves and signals** (futures from Yahoo Finance; carry is the annualised slope between the 2nd and
 4th listed contracts, the same definition as the backtest)
 
 | | Front month | 12th month | Curve | Carry vs 5-year norm for December | Long only when backwardated | Carry long-short |
 |---|---|---|---|---|---|---|
-| WTI crude oil | $81.93 (Jan 2027) | $71.74 | backwardation (+14.5%) | +12.0% | long | long |
-| RBOB gasoline | $2.484 (Jan 2027) | $2.204 | contango (-51.4%) | -5.1% | flat | short |
-| Heating oil / ULSD | $3.385 (Jan 2027) | $2.985 | backwardation (+17.6%) | +1.6% | long | short |
-| Natural gas | $3.61 (Jan 2027) | $3.95 | backwardation (+165.5%) | +164.4% | long | long |
+| WTI crude oil | $82.55 (Jan 2027) | $72.26 | backwardation (+13.9%) | +11.4% | long | long |
+| RBOB gasoline | $2.490 (Jan 2027) | $2.204 | contango (-52.0%) | -5.7% | flat | short |
+| Heating oil / ULSD | $3.373 (Jan 2027) | $3.016 | backwardation (+15.4%) | -0.6% | long | short |
+| Natural gas | $3.64 (Jan 2027) | $3.96 | backwardation (+163.0%) | +161.9% | long | long |
 
-**Spot** (EIA, as of 01 Dec 2026). Brent trades $11.56 above WTI.
+**Spot** (EIA, as of 08 Dec 2026). Brent trades $17.15 above WTI.
 
 | | Price | 1 week | 1 month |
 |---|---|---|---|
-| WTI | $86.72 | +5.4% | -19.4% |
-| Brent | $98.28 | +7.1% | -18.2% |
+| WTI | $84.21 | -2.9% | -10.8% |
+| Brent | $101.36 | +3.1% | +3.6% |
 
-**Cushing crude stocks** (EIA weekly, 27 Nov 2026): 25.0 million barrels,
--0.6 million on the week, vs 26.0 million on average for this week over the past five years.
+**Cushing crude stocks** (EIA weekly, 04 Dec 2026): 24.5 million barrels,
+-0.5 million on the week, vs 26.4 million on average for this week over the past five years.
 
 **Headlines**
 
-- [Palm Oil Prices Ease in Malaysia, 9 Dec 2026](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU25RRGNHbkZLVzVHSUZ2bk14YTMtamxkUGRZNXFJV0NMbkFDS0VlMXdla09SRC1kNGhSUklkZFdCb0puMDdfa1FPV3UyQ1AzUmZVVVJmWGtOWWpJWUtRbkxhV21oQzctNy0zWFRlSmRkMjdqbXBRT0YxQ284WnF1Q0pRWjdRbEx0YW41bEJHeFNWTlJYbmlMaXFRS3pZRTVPSjZGVHg3cDJTUQ?oc=5) (CMB News)
-- [Global Oil Prices Fall as US Crude Inventories Rise](https://news.google.com/rss/articles/CBMie0FVX3lxTE1Dcy1qU21tbF9RQmtrMDVpQ2tnUmFiallfWUoydGlSUXZyTDYwQTFTQlZydVlPTTZsa3MtU1NXMlZWUXFDY2RSQ1NDeWt5VXN3ejlZWGtEOWxDWWFpMjB0VllNWTFEYjZJYXk0bWpzQXV4Z0NQbEFfdnFUcw?oc=5) (8AM Media)
-- [Rupee rises 3 paise to 92.61 against dollar as crude oil prices soften, yields slip](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQUxzczhNN2oyN2ktWmlYLWNQbW9MelQtdVVYb045UG5EcGxnZTV4RzBSYmJ5QWtHbWpTVzJNS2xPMXNKSkQweDJNRFVFbmNGU1h1bVQzSU96cmtIbFpXUW5YSUZtT0Zkek92YXNDTDJDT2VIWHk0N0N5NTc2dmlTRXZLMV96am5xdnlJWTU1S2dJVWxBNUxRWEUyVTZ3OTVUVHdXelZUTDVzMVlzWVpxTXJ1RXFlV09hdG5fMDF2T0k1NGxOTFA1SURIdWxjVGcxanR4aF9NSGNmNHUweHBsaWxXTzNyRzZqNDQ1VVpvaEpXWjgydzB5SHhqWV_SAYICQVVfeXFMTmZqRDBSQkdmMDNObGVDYVhSWFA0MnBmX010bERwckw2MGp4Sm9nSjgtdWZTSmdyU3ZPbHYtazBRMkN0M1FPUjFENmJZQXJHbWxPVEIxUjNydi1wUndCRHFTVTdQNWpVSTFQaktjc1BPY1ZGcnlpWkZYX0NJR2dhYTl0SjVyclk0X295UVh0dXVkTXI0VGFzR2htNkxjTG1idl8tTzZBdWhKVDBma1YteFdXMVRhMjlUdjBXZGZTeUt4TVJudW5uTTA3Nk9BWGZoUWNxQ0FDbUxza2RCWC1IWi1aM0d5UWRVYWEyT21YWjExaDZzVjg0dWx5MHNDTk5UMlJ3?oc=5) (The Times of India)
-- [Oil prices rise in global markets](https://news.google.com/rss/articles/CBMihAFBVV95cUxQeVZyVTd2dVZOb3dCc2FaWTY5NVdlQzRjRkNfSGF3dVczRndrS3Z2bk83OXhyLTRkcEJpTWxkMl9uU19zOXRXUlN0RlY3ZWhRRk5JZ0Z0STdmLTRKb3JEMVFIRGx0RlotaXA4Vk00RHAtTmJlTVg3ODQzVFp2MXhOeUx0X00?oc=5) (Apa.az)
-- [Oil Prices Fall as US Crude and Gasoline Stocks Rise...](https://news.google.com/rss/articles/CBMiogFBVV95cUxNcnMwWWFYaU9NcDRvWVpnd3Y4T2E4QTRxZzJTSWt4Vmd6WG9pVUJreVBJQWkxTHRpZllYYzR3ZWhOaWpySzBjaERZQll1bEY0aUNqYXlNUGpUOWViNVdfZDdqVDdaWl83MTJydFU3cDJQckpLY0JkMlVyVkxiNkdIelFjUk1CYkt2R3F2QlY0d0FXcFRqZmQ4VG1EdDJTbTBSaEE?oc=5) (Jordan News)
-- [Don’t Count on Oil Prices to Restrain Inflation](https://news.google.com/rss/articles/CBMipwFBVV95cUxQem55MnN1SG9qeHJlbU9IVXljX1J1WlJrTGQ3eFR4NEVBM3JTTTctSTRubVpobnBzcGhGYUJKZFpqMC1PWVVKMmVRbjFwYklFSUFTZWYxZWFOODdCa29haExDUkRnNnptVGtmdmtPYnk2VS1jZUx3U1diblZWc3dBLTA1NjFFQm1IZXVYM2ZPQld0bHczdTQwcWtWbXdWclVhSUZoWWc4SQ?oc=5) (Bloomberg)
-- [Oil Prices Today, Dec 9, 2026: Brent Falls 0.3%, WTI at $82](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQ0hqWGNmSWZfVEIyTzRORmVtTDZQU3pkY1VGYmFFUHEzdXRzeWR0Y1N2Y1pVV3hyc3VCQmdkcnBNYmM1SFAxRVNzMHA3SUpibGFnNXE1bVhxZTM2X1U1TzNQRTJHZEotTXFfZThXZ0RhM2M4bl94WjlvYkhQelZaLWE5alJQRVE4TWZMT3BQY0xtWE1taFZORUtGNFA3eGctZFJ6ME1jMUpLWUJrZkRmeG8xc0NRMjl5ejNfLUJjMm9qMmlocFdYalhrZXZMMFNRSUNLM3RSTi1JX1hXam42RXo1cWdVeWkxVHc?oc=5) (HDFC Sky)
-- [Oil prices inch up amid shipping risks, even as US crude stocks rise](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5) (Reuters)
+- [Gasoline prices rise, diesel prices fall by nearly 1,000 VND/liter.](https://news.google.com/rss/articles/CBMif0FVX3lxTFBIWFdqNFNMbV9fRE4xd0RJY0tRejU4emwyN3BfQmtFZVRoTEFUUDNTclZ2OXNqc2ZtaFFtTWZlNDFBcVdFUlpsVEJJMUwyeFQyUFdRb2RTQWh4NVhmVU1ITmlrelpYVVNveWtNS0x4WjdfOHJvc0VBai1ZOUM5bFk?oc=5) (Vietnam.vn)
+- [Oil prices retreat](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SV2ZXMzdGUDVOT0VCbmZiQmY3cWhDQXhPTFEwNTYtbHRjQTRuR2s4VklpeDhMdi1ETDhESFVKcW1WeE5EYjR3RTZMYzk3Y00?oc=5) (وكالة سبأ)
+- [On the afternoon of December 10th, gasoline prices reversed course and increased, while diesel prices decreased by nearly 1,000 VND/liter.](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ0Z2b1ZZdzV1R0lxaldYajI5TWRGZFRfVGpkTTR5UEZDcXJWazhRWURYbVQ1VlJZOHkwVVR5OC1JXy1PbnRRdXZYU2plNlMtMVVWQjlPeXZrQTJZUmxScWVsbE91X3JEeEEzM1k3Y1BfTTY4UDk5ZWpDc2pPd1JzQmtNNjlhV3BzR2N5bVBVMHFiMlhabmc?oc=5) (Vietnam.vn)
+- [Egypt PM cites soaring oil prices, global crises behind latest fuel hike - Urban & Transport - Egypt](https://news.google.com/rss/articles/CBMisgFBVV95cUxPMWJ4NmFfbDUtOXcyWFl3ZXZ6YjVMRjVvc2luYnZFUVhoT2NBb3lOckhPWmdLUW1yTXEzanVDU1M4TXRRbjNjaHlWdHR4b0xyWUdSSVR3MUM3RzI4NzdHUTBkbEpMRUw4cGVlSHg2d2xQNVVxTVZneHhUV3Y0bzJmc0k3ck1VTFg4UUt2YWlESW53Tzl6VDhZbkhIeFAwS3JHOGlza3RrWG5EcDByVkt5SmJB?oc=5) (Ahram Online)
+- [Oil Remains in Tight Range as Growing Supply Outweighs Escalating Mideast Attacks](https://news.google.com/rss/articles/CBMiygFBVV95cUxOdXA3TUpZVXdDRl9NN0FXNWJKaElrcFRJR2dIeF9OVEVTaXlwMUZ1akFvMlNnNXM4RHRBa1hXU0phNHZYeHBEaVB2bVFKMVRuSFF0NWctbjZfUTBNLUFvMFlLcXd4aVlOb1FNSTB0UmMtMktid21XN2NEMENHcFl4WXNFbGhOUkw5Z2Z0RDllVlp1dWd0M240XzVTMURsdEJIaVdtVUJVeVJNQWxVSmZIRE92RmVpR3NXUFhyUHJJTWVJZG9yMEZ1WTVn?oc=5) (WSJ)
+- [China Leaves Domestic Gasoline, Diesel Prices Unchanged as Global Oil Swings Fall Short of Adjustment Threshold](https://news.google.com/rss/articles/CBMidkFVX3lxTE1LU2ZNUVZycTJ2aXZfRkZoeE55TzAtaXVSQldrVUs2d1NoSjhiT1AzQzhkUVRCZURrYVVpdlVlamd1R0x5bTRwRDlCeUptU092VlNyYzREMDVleXV2N2xlM3lHTjloMk1ISU9fWWd2UzJ1NS1za1E?oc=5) (BigGo Finance)
+- [Oil prices: Brent and WTI outlook amid global surpluses](https://news.google.com/rss/articles/CBMifkFVX3lxTE5wenNxTFdvX1hWcmNxMDQ0SzloekxNQTc5ZDRkVnJ2cGRaM3VCdXduZzRLOXhmdnc1NjY4U0RMUU42YjRDYUpaVHNTUjRzUjJacWNIbGxoNG91YkJMSjdGUFZuZDhRTU1Ka25kbU00TF9qZDdXa0JfVEhMR3ZCUQ?oc=5) (UkrMedia News)
+- [EIA sees global oil stocks increasing amidst shifting dynamics for global oil trade](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcC1tcTkwYzJ6SzBlVHEyOGZaVFVKUEU5bXF3TVk4dnJVUUhNbklGV2lHTEE3dXJ4N08xc3BKRnkzNldaSVZXekZjV3A5cEhIaXR6ZDctOXZpd3lzbFhCMWdfcUpBM19aR1BBcm1nUVhycTFKMUx0akZMdmZDYVloVms0NEZtRDNiRjBPa21CUWNUaVVUbDZJX2JtbncyMVN2WXZGODBQZWRMMjRiR3lQYU95NmZ3VloycEJobW1hZ1R4Z1hGTXQyeXQ4YjZPbmExMUxHMng3MmY?oc=5) (Hydrocarbon Engineering)
 
 **From EIA**
 
-- [Without any operating refineries, Arizona's fuel market depends on interstate deliveries](https://www.eia.gov/todayinenergy/detail.php?id=68584)
+- [In-state refineries supply most of the transportation fuels consumed in Alaska](https://www.eia.gov/todayinenergy/detail.php?id=68605)
+- [Without any operating refineries, Arizona's fuel market depends on interstate deliveries](https://www.eia.gov/todayinenergy/detail.php?id=68604)
 - [Pacific Northwest refineries supply transportation fuel across the West Coast](https://www.eia.gov/todayinenergy/detail.php?id=68584)
-- [Natural gas generation set summer record as renewables gained market share](https://www.eia.gov/todayinenergy/detail.php?id=68564)
 
 <sub>Signals follow the rules tested in this repo. The backtest shows they are weak, so treat them as
 a description of the curve, not a recommendation. Not investment advice.</sub>
