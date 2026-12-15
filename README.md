@@ -23,17 +23,17 @@ There is also a [Streamlit app](#curve-explorer-app) for looking at the curve on
 ## Today
 
 <!-- today:start -->
-### Energy brief: Saturday 12 December 2026
+### Energy brief: Tuesday 15 December 2026
 
 **Curves and signals** (futures from Yahoo Finance; carry is the annualised slope between the 2nd and
 4th listed contracts, the same definition as the backtest)
 
 | | Front month | 12th month | Curve | Carry vs 5-year norm for December | Long only when backwardated | Carry long-short |
 |---|---|---|---|---|---|---|
-| WTI crude oil | $77.20 (Jan 2027) | $69.42 | backwardation (+11.2%) | +8.7% | long | long |
-| RBOB gasoline | $2.356 (Jan 2027) | $2.100 | contango (-54.4%) | -8.1% | flat | short |
-| Heating oil / ULSD | $3.219 (Jan 2027) | $2.876 | backwardation (+16.9%) | +0.9% | long | short |
-| Natural gas | $3.97 (Jan 2027) | $4.04 | backwardation (+188.1%) | +187.0% | long | long |
+| WTI crude oil | $76.19 (Jan 2027) | $69.51 | backwardation (+8.4%) | +5.9% | long | long |
+| RBOB gasoline | $2.312 (Jan 2027) | $2.061 | contango (-54.8%) | -8.4% | flat | short |
+| Heating oil / ULSD | $3.125 (Jan 2027) | $2.802 | backwardation (+15.8%) | -0.2% | long | short |
+| Natural gas | $3.91 (Jan 2027) | $4.01 | backwardation (+191.7%) | +190.5% | long | long |
 
 **Spot** (EIA, as of 08 Dec 2026). Brent trades $17.15 above WTI.
 
@@ -47,20 +47,14 @@ There is also a [Streamlit app](#curve-explorer-app) for looking at the curve on
 
 **Headlines**
 
-- [ESTIMATED OIL PRICE ROLLBACK⛽📉
-
-Effective Tuesday, December 15, 2026, oil companies will implement a fuel price adjustments in pump prices nationwide.
-
-Here are the estimated price decreases per liter:
-
-#AllYouNeedToKnow](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdzh5UjM1Ylc3alNxQnZySzc4XzRaVXgzMkVEN3NSSDMxVVdTN1NkUjJNWXl4QXdtLWsxSEFqZjlqZWNhTnEycl83YVNPZ2p1X201eEpaaFpZNlg2cmZKN1FWTGZ3SEF2aUc5cjNVUWhhdnlSbEJMTEZwelh6QllmSTh6UUZTZVlPX2NBamJmeFdyWk11S2Ewc1VPSG40Wnc2Y1JUSlE3Q2Vwejl6MDlUZ3lhR3BxcEY3dkRya0t0WDU1SU80RlVhSlNfdEdqSldXQWxHM2xqWDI3TTJ0ZVVN?oc=5) (Facebook)
-- [Why Netanyahu's Exit Sent Oil Prices Tumbling, And How It Could Help Indian Markets On Monday](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeVlmLUhkb1ZxeGZ2eTRYVm1zaTJrRVRoeWxNMWo0WlJXd1JQNWdyQmgyNEozN3puV1dSNXZvWGxaMWl4YjBjVWY1bU5PQzByMjBhR1pwM1BoaGF3Rzlya1pLNjYxUnVVOHJYNlBwODdnZlBmRzNGRk5pOU8wQkhaSElYNzZuUHQ4dm9NOGRocWhhTHZlM2RiYWN2RWlhWG5LTkJmSEJTbF9DNS14b2JWTmFiZmYzRHdRM21CTzFuTVU1UXd2X1UxbDRuckxBMDM10gHYAUFVX3lxTE91blJ6ZDJDTXRFSWE2azRndFhweGhHZXhwd1UwYTBWa2JVZDlIMVo2TGRkOEZ0UUkxaTJFbl9MT3dud283TjNvZHRfMmgwZHRLZ0FISXZUOU16Ml9GWjNYekl3N19YNF9XQzZXX05sVUdQeFZlamNoVzZGX2l2UXRHNEJpQjBrOFhCd3FPR2JGbmFpV3p5NFlhR09yQ21sOHIwNF9zeXQzd3AyTG1ZVWRESjk1WVNWZHE0YlVMbWtkcVYwNFNFR0ZWRTl4djZQMWZwZUdrWFEwTA?oc=5) (NDTV Profit)
-- [Oil prices plunge 6% amid supply concerns and weaker demand outlook](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1TbnVMcE5rdktPajA1cERPM1NzdTJzV2JlWmdNZXdzc3hLSUJ3TTcxSEhaajBncXlsSndyc1BJMm1TOFNESWJob0hOWkI?oc=5) (سانا)
-- [Oil Prices Plunge More Than 5% As Supply Glut Fears And Geopolitical Developments Weigh On Markets](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQkpSc25mbFNaSHZ1eWZhb1FzdlR5dXI4cVB1Zm5FWFltUEREaFJON19IRV80MGtrTnJrUHM2X29vZmZQYUJjN2I1aGsxemJoYTlIRU5QN1pnd0N2UVBQSEZMTnZ5amZfaHZXSzJpblNWVURBODdtQkwzcW1WUnVDRXpkaVhIem0zd3hrN0loSUoyUURaRzQ3N1ItOGNjcXZ4SW5ObUdhdmZxalR2bklFX3BrNzZ3dF9FeGtF?oc=5) (Arise News)
-- [Why Crude Oil Prices Fell To lowest levels Since August? What It Means For India](https://news.google.com/rss/articles/CBMizAFBVV95cUxOMExyM1hUbXJPWlZmcEVIcEExWG5hbEdZWlJPRGt2LTJkZGJrVzNaTHhpeWEwZ1hhSGpwSXo0YnY2QzlKcjh0VmtHWGpORWF1UHg1UEdVa2xaSUcydkwzWEdXcTdPb2FudkpWYXlmamM0VmQycDBzeEF5V1lwcms0S3VXV2p4Z2tpOTNMMEw3TjdQWGNrYnk2REs3Z29kNTNiWTdDV25DUHVIOHNJM2VMcUtObDFVNW5DOGZ5YTZIeVVwZlp2UHp4OFdwSU7SAdIBQVVfeXFMTlQxR2xjSXFfUXV3b0pMZWw5S21sOTRKOHdQenN3TW94N09MS0V5Q0ZJNmJFdE95eGtXSlRkYTZOM0ViRnFoZnpGLVlSbWxYeXJrMS1jamh6RTFVOUM1dEEyaFNYbTN0TFpLeXpuYUo0dm1oLTFiVVRNQ0M1NnN2cjdkbFN0eFVLNnBBVlJzTkZRSjNCMEJDNmtHaWNQdVBrRkRLYkpqLS10MHhwc1VpUUJlTFJGYkdyZllNQy1nNmxYNl82NHgtdWsyejB3WWc0UUFB?oc=5) (ETV Bharat)
-- [Global Oil Prices Decline Ahead Of EPRA Fuel Price Review](https://news.google.com/rss/articles/CBMiakFVX3lxTFBTdUlfejIwTHVKZ1dHLTMtMmxmNldZMktzcm1QSEhTTE9jemJ0QkR5S2VwcWJGOEJ6blVxS1VxU3VVOWRFbTRhNG92WWI4UHVMbEF0V0xQSlNXV1BxV2gyZ3k0SVpKTjJYZWc?oc=5) (The Kenya Times)
-- [Oil prices drop to lowest level in months](https://news.google.com/rss/articles/CBMipAFBVV95cUxNaG45UTlUZ2VuNXI1dEt0Z0Rvc1pwdmlxX2JyWm9HWDYxZzhYZDM3ZHV6cFVvejdCeTJHNEdrc0VzbGhTcW5JbWRIcDA1NVN1U1d0MlQ4b3JfWTEwRkU1MmJfTThIeWtzbE1Hc0xsb08tOHlxdDJkb01VVDJucEt2ZlJhVHMtNjZub1FOeHFHamNubjZfU3oxX1JxaXpkVG50Q1IwMdIBWkFVX3lxTFBHRTQ5ODVvNGNZMTJxUUxkV0ZpVnpPaUdpc0tfQjg1SUs0WWJsTzYtbWhmakFTOGhuQ2dzcGVkNlpEQ01EaFJoZ2NfTzREYzRHVFJPX0NSV1k4UQ?oc=5) (Oman Observer)
-- [Oil Prices Fall as New Israeli Government Eases Risk of Unilateral Iran Attack](https://news.google.com/rss/articles/CBMiigJBVV95cUxNUmFvaDdRTF84VkZBU3h3NkNVdEk3cGFlX1FydEZ4d29wV0FmWFR6Nm1XUTVnZy1yekxucklPWVlFLXVIYjNSUWZFUktYdjNpN09oSTNobjJmbGlzVUZVYzZiMi1QMnBZaFhISHpxcDg3Unl3OWZ4aGQtVEpmN0dZZUdobzd5Y2pMOE81NDktZlN4aThjMGRiV2RGMzhwUlVzUUlVNkNnTml1Q2RQMkpTTjlTUlVKM09uNUx6NDRhNWJtWWZwQm1OZU5YeTlxbzluQ3FpelhQaDNvVlVSbUtBN0l4dFZLNnJqakk2eHlia1hfcmlsSnBlT0lzcjhFdm5oeEc1cWFHOTlFUQ?oc=5) (Haaretz)
+- [Jacksonville gas prices fall 12 cents, averaging $3.28 a gallon](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeWNCSHFyeHpjdXo3WUZlLW9hYld5NXFUZDFNNmd0cHc5a1NWXzRtWlppdDE1Wi13VjVBOEpfZlFKWndYTE5aNkl1MmNyU0NNNldLRzlPRkJvMjk3UUt1Z2dlQmhDTnhfR2tCVmpEdm1NcWc2bHZxdEhNZEJYYmZGX0Rlb1kyR2NGendua0R4RHVDRDhlNnhuNzdYWUxMU2pIU0ZIVHp2VXE5U3Y4UWhxb0RjNUktRU1TZ2VzX3g2Q0ROZDlBdDB2bXNpcXpyb2dO?oc=5) (firstcoastnews.com)
+- [Crude oil forecast: WTI threatens trend break amid 2027 surplus fears | Technical Tuesday](https://news.google.com/rss/articles/CBMizgFBVV95cUxOQWhXNjYzTzgyUHNtMWFRcTJGcG1rM0FhRWNHZkZLMGJlaDBfQ3loYWh6bE9ZMWM2bGVYWXg3MVFyMmlMZXgwRjNqZVdvcnZ0WVBLRU5ySkZnZXN3Y3RGZFFURFBtbjR3TndiOE45bk5lMVVpcmNpSEZKZk1sSXBRbF9ydnFhM21fS1FGSUFlam9iUFZjaERDLUN3ekc3cnhMam04T1UwelRCREh3M0pUSnNTSEVEY1pTREVVRTE2ai1FZll2ZWI2TlFOUGNWZw?oc=5) (Forex.com)
+- [Construction materials prices edge down in November amid falling oil prices](https://news.google.com/rss/articles/CBMinwFBVV95cUxPaWVUcEdzUUZ3WnJmTHhYWlBjZHdfYXJ1c0N1RHNYanAyb19yejFJNXJCWDZYRV9ha3lZWkRlZTdoZUNwV3ZaQkJVTjkxSHd3TDAzMUY0dVR1ZjA5T01yZW11S2FfelV0Sjdla18wMFdoVWVVWVA5dUJvRGZwNTdEVmFDZFJfQ2xTY2I5bDNRYXNzQ3ZtOFYta3ZscGVOMFU?oc=5) (Chain Store Age)
+- [U.S. producer prices climbed in 2026 as energy costs surged](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDNjJiZHpvWFZfUVVHMXBZaEVpWGpNVVJFYjJJUmsxLW1UYngyOUtsUGZJTW03MmtqbVJXS1J4MzRHN1RqekJRQVlKS29DSi1udENBcFh0Y1ozUV9SSWlfV3JxeXM?oc=5) (qz.com)
+- [Crude Oil Prices Rise on Saudi Output Cut, 15 Dec 2026](https://news.google.com/rss/articles/CBMinAFBVV95cUxOOWtpMlRTZzZncTEwU3lnOVNNNWt0S2pSd0M4OG9yajRkQUk1V1I3ZUtnN2dpUVRSVHkyMUZRRkcxcUUwQ2MwOEYxS0NucnkyOG5IdTdJa0NfU21IT1RaejNDMzZ2VGtmeU5icUw2eXhlZjZ0U1FyWHVtRm5VeEg4Yk1nbWp6b3YxZmpCWUtMTmJlaDVjVVF6R1NpRTk?oc=5) (CMB News)
+- [Oil prices fall to four-month lows as global supply surplus concerns intensify](https://news.google.com/rss/articles/CBMiywFBVV95cUxPSnRkQzlQeHdpY3I1bGVneEx1QjNPLU9hVXVmODE3UHM5TGRQUm5ySGphNEJoS3RVRTZjaUloc2tQQm5Yd29iWi1CczJwemN4WTVlWmZrVWdRMDhRQzFrODFUbWkwS0UzTmdDNmZHelpJeTVHd0wxNjI0UUdXMWs1YzJqVTFaNmVTMU1CNTM1WnRBdXRCU0xkR0tlV1dyUlNKN1o1XzktM0xWQU1kQmF2SXZMMGpFTHhQS3Z5M1dPRW16aF9yaHVnMW84dw?oc=5) (Economies.com)
+- [Will fuel prices in Ukraine fall in the near future? An expert explains](https://news.google.com/rss/articles/CBMihgFBVV95cUxPT0FzZTdIN2duanU5eURwRW1fQ0NpRGY4UmtFbHZUODRiaGdBTUJjYk1Uc05tTW9ra2FZdklHLUoyV0lFdHRMajFPdDBBakVWaUxBZ2tYS2xTa0h2TkU1WHlNZHFsZHJqa2x1Z19zX1Rfbkp0THUzeU5WdldEZ1hfZ0tZYWJ4Z9IBhAFBVV95cUxNU3QybFMyWHFycndSYV8tdGpsbWZWR0tLa3NFbnpWZ0JTTWZQWEI5azZJM3FHQnphMjc0THVSVG9kZ0NkR1J2dmpoZFNrcEYwTVU4TUdSY3hYdTVjal8ta1EzaGRlcFdtbFF2ZGZNYWpnOE0xZHIyZUxaYUJISTZNeUtfalU?oc=5) (Українські Національні Новини (УНН))
+- [Producer prices dropped 0.1% last month on plunging energy prices, but inflation remains high](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTE03X0RDVmpPZ3UyTFUzY1pHcTRFZmxyS2M4bjhxdGlxQWhmVm5VdkJULWVCeGJQSXpuajNCUXROOGxIcDQzSUJQWE53MzIydEt0eGZIM25Bam9rcjZ1YzhiSnJ2RzZFYmhLN3ZTeWcwZ19nYlZuMldHVGw1Qm4yU3NQWDFoQjljaHM4T3RsZkZVcVRfU05hWWNHN0JtS1JndGVIQnVIa9IBrAFBVV95cUxQTTVURjVVWjUzR095X3l0SExEcXA4QU5VLTFoYlAybjZ2N0xscEJnR09YWHJBMXRYckVLOU9GN0FkRXFRdHB4SXBsRE5KeEIyNnN4U3VWd3RVaTZIT01Xbjh5cmlnLWRjbDBhUUVlbGxRdUZEUi10S2czZEQzU3dTNzRmWmZiU3hZVzU5X0JCY2gxSmFjemZ5WEdZcHZLOXpSOHhRb2owVkE2S2h5?oc=5) (ABC News - Breaking News, Latest News and Videos)
 
 **From EIA**
 
