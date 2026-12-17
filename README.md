@@ -23,38 +23,38 @@ There is also a [Streamlit app](#curve-explorer-app) for looking at the curve on
 ## Today
 
 <!-- today:start -->
-### Energy brief: Wednesday 16 December 2026
+### Energy brief: Thursday 17 December 2026
 
 **Curves and signals** (futures from Yahoo Finance; carry is the annualised slope between the 2nd and
 4th listed contracts, the same definition as the backtest)
 
 | | Front month | 12th month | Curve | Carry vs 5-year norm for December | Long only when backwardated | Carry long-short |
 |---|---|---|---|---|---|---|
-| WTI crude oil | $76.31 (Jan 2027) | $69.33 | backwardation (+8.9%) | +6.4% | long | long |
-| RBOB gasoline | $2.331 (Jan 2027) | $2.048 | contango (-52.0%) | -5.7% | flat | short |
-| Heating oil / ULSD | $3.090 (Jan 2027) | $2.783 | backwardation (+15.2%) | -0.8% | long | short |
-| Natural gas | $3.94 (Jan 2027) | $4.01 | backwardation (+196.4%) | +195.2% | long | long |
+| WTI crude oil | $79.44 (Jan 2027) | $70.81 | backwardation (+10.3%) | +7.8% | long | long |
+| RBOB gasoline | $2.438 (Jan 2027) | $2.141 | contango (-49.4%) | -3.1% | flat | short |
+| Heating oil / ULSD | $3.291 (Jan 2027) | $2.887 | backwardation (+17.8%) | +1.8% | long | short |
+| Natural gas | $3.95 (Jan 2027) | $3.96 | backwardation (+203.6%) | +202.5% | long | long |
 
-**Spot** (EIA, as of 08 Dec 2026). Brent trades $17.15 above WTI.
+**Spot** (EIA, as of 15 Dec 2026). Brent trades $5.60 above WTI.
 
 | | Price | 1 week | 1 month |
 |---|---|---|---|
-| WTI | $84.21 | -2.9% | -10.8% |
-| Brent | $101.36 | +3.1% | +3.6% |
+| WTI | $77.73 | -7.7% | -15.5% |
+| Brent | $83.33 | -17.8% | -12.4% |
 
-**Cushing crude stocks** (EIA weekly, 04 Dec 2026): 24.5 million barrels,
--0.5 million on the week, vs 26.4 million on average for this week over the past five years.
+**Cushing crude stocks** (EIA weekly, 11 Dec 2026): 24.2 million barrels,
+-0.3 million on the week, vs 27.0 million on average for this week over the past five years.
 
 **Headlines**
 
-- [1.4500 on sight: Canadian Dollar hits fresh 21-month lows amid lower Oil prices, hawkish Fed](https://news.google.com/rss/articles/CBMizAFBVV95cUxNb2pMZzJXdUVzTzcyd1AyUTZkeU9aVDVTUTNwZGhCU2VlQUJRRFNRWFltNmN1WWpaOVpwbExMNjdpMExLT1ViSUR1OFVZenFxZW5aMV9rMU5UMmVFcmcyTkZrVDl5TTYyclJhTi1oaXpvc25HbTliUmlZS0pwSEsyQXhvc3d3endSbUZUSVA5MmxmTTFKZ21WQm01Y0FsY0hmWmQ0WURKOXczalJsaElpbHhGeXRIdnBCTXhDUjRzMUZia2RLSk1nbDBuelI?oc=5) (FXStreet)
-- [Oil Rebounds After Tuesday’s Losses Amid Gulf Shipping Threats](https://news.google.com/rss/articles/CBMirwFBVV95cUxOYnhhelk5eER4Z0FrV1huWVJpUmg3bUhnLW9IUmdLWEFaOTFTSm9nYUpySm5NOTBrNFZZdzR6aHZKOUQ4LVFZblYzVGI0aEdVWm02SUFUZkVYVUx1dHpzaGR4Si1XWG5WY1MtOEJSbDM0cXR1bml4VzA3dVRaTTBDcHRmWUhlYVFFSkJlcnMybWNXbFo3NENhc3JIZ19vQWNrRHZIVlZZMFZ0S2gweEZr?oc=5) (WSJ)
-- [Oil Prices Rise As Gulf Countries' Crude Supply Risk Lingers](https://news.google.com/rss/articles/CBMijwFBVV95cUxPSFZEVTRfX082RVNOcU03WkVQdzJqNnU2eGZXRXZzXzNRaFc4OGhxcEYzSEM0OGxHV1ZNYndOaTl3TGR2Um43aXpQbU9xam1kWWNkTmZoM1lTRmszN1pHT2h1RUVXMjVoMDFrZlJodnZMRHZ5d1ZUUjZYMFdTV3R1SkNCMXBzbHk0bDJKcnprQQ?oc=5) (MarketForces Africa)
-- [Oil Prices and the Court of Mad King Trump](https://news.google.com/rss/articles/CBMilwFBVV95cUxOSHk1Z194MjcxRno3MzZMbk03NkJDdDRRTUFaMjlLRVNQSUpMWVNkYl9pdTd6ajNtZmVWZ2VuaFRNQWVpLU13TDlGR256ZjhrZjhrLW8tazBnd3ZsN0RISjQ0VC13OS1teGZONU5GTWpOWUwtOTFNLUZGOE1La3laS2FrSjIzbnpFVWtxNTk3Tlo5cGJmM3p3?oc=5) (Blain's Morning Porridge)
-- [Oil rebounds slightly but remains near four-month lows](https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5) (Reuters)
-- [World oil prices are rising again: what is the reason](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZcFZpVHdXUy1pTnhYR0FwV3NMYXNJdTFFMzg0Rkt2dHI3Y3hGUWo0T3ZjMnNORXJ5RUNsbG5YZTlOUURjYXJfZ2xPdUI4SElUOFdIbC1UaV9iWE5SNWJhczJ3aDJ5WDU1ZUQ1TjRqOVhMZDFLVHZGRFo1MA?oc=5) (Прямий)
-- [India's November crude oil imports fall to lowest since August](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUhqWFJ2bjFOSEtEY212Vm1tTHdldVd0c18tbWpuc190N2tYZGVwNTRGbDg5amoya0RYOW5oMmxHSmZuVWozbFQyaTJEcmtlNGVRaHpNdDVoSjcxUU4xX1hNYWRXVjZ4N3dVWFRONVkyUVBUMWJWY0txZXVKMmhqUW8ya0dWclZ0NHJIX01jcUxuSW9TcWRGMHVZZVNNUkJlWlVVclhHLXhIYTQ?oc=5) (Reuters)
-- [Oil Rebounds on US Inventory Draw and Shipping Tensions](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc091Wi1mMHZjc3FDZ3RUU3JnMksxV29rVU5kLUVnamRhamZwWmtTOEI0YW11MG1ETUc1NjM4RlRha1pWM3hJUDlKZm5fR0NuQ0VXdDhESl9QeE50V25XakNlYWFCR3RsWTBTMnZvdHB6dHE3S3EyNFJOV1JMb0lFZ1RqelFudEZO?oc=5) (Global Banking & Finance Review)
+- [(MARKET ANALYSIS) Oil prices extend on the prior day's rebound amid ongoing Middle East tensions and following weekly inventory data](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVTh6S1RGTVVfVS14b2xDRkpSdXRMWUhlTzBrM2k3VFoyTFlETFhmSUM5WkNRVE1kVFlPTHBmMGo0RWpnQ2RibHp2V2FGOUV2VjE0N2hyNWpGWEdPWW5wZmxmeUpPNWF0NnU4dF9CdzJfeGQtVi1TejcxNHFhZzlzMGdfU3g1M3dna1dYSHB3MUo3ZEUwTFJleWVnODViTndONEhsTHYxQ3BQb25zQThNM0NKWWlwZ3BpY3A3T1ZWVGVoc3U0X3VrOXNrSXQ4QnlTZXFZV0lfMmZnNWlpemNYR0NJcTdCS25BdUo4Nk52MWdtclNGYlNFcQ?oc=5) (Newsquawk)
+- [Revival in oil prices, Treasury yields could push Indian bonds to look for direction](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWmhvMEZrTUVQVTV3RHE0a1BJdy12TTZlRUJSNUNGMGw2Q3AzUy1feDVUY2paQXNPaTlPYU80eEg3ZFNVZHhVSnVkdWNzdl9md0pVdVFMV3NqZ0NFWkt6ZnpsYnhXSDZabmFqNE1fRzBfRWVtdDhjeXFVakVMMGtTRlRLQW9vNWQ0WWZ1Y0wyWUNFRVpPdHM3Wmc1aDY3ekh5LUdDVmJaVHVSa1hRN1gwYnRKdXVSMlRSS1hjVFBCUmxwNmg3TXZGVXNCMjgtVVFya1luZlJMQ3VwM1gwVkRIdW1ycERwQm5W?oc=5) (TradingView)
+- [Oil prices rise as Middle East tanker attacks revive supply concerns](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZDB1RmxNS2ZtVTJOb1Z5QVQxS28tdmZEVVZ5SVIyWTQtQUlPSDkzem9uTURkNUk1eGxlaFVxN1V1TFRnMFNkLTQtRE9wOWtJUzVsNUtyeE1pQjgxYnlYUGN6bkR1RWVvYzBadGtEek9NWTVXUUl4QmcxMFRXelZSM1ZkTk02cndIam83UTlLaEZfanpmV0FFazI2VFNjSHlhSk0wWVpFY0dYUzFsUHhxS3RGV3Y0TVVLTXBObGdGdWRRRzNINWRuellsTHM1N3BxbGdVMHkwWGpNYkNoelgwc9IB5gFBVV95cUxNLTFYX0xQNmd2VFRyM3VKN2h1Y2MzdDYwbzY5cFNnRW03d2M3c0FGcTR0cGtQamVUenJtODhrNkx3dFFMTm1sNWhqZjRfUy1zTFYzVEFOMUo0YVNxeHp1UHNOU3FWSU5wb1htd29fSk1TdEphVXhkMm9icDBHenZ5ek1HRm5zMWNrbHhzLVRRYnhSc1cwU2I3NzNCeERmLWpweXhTSWxtMnpFWmxoYVFUNmhDOFpIWTVaN1hvVjdwR0NXWFo4Z1p3M3lKUVRBWXh3ck9kRjZ6VXlHU0xxcHI0Rno1WXR0dw?oc=5) (The Economic Times)
+- [Ringgit Faces Fresh Pressure As Rising Oil Prices Lift US Dollar](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWGYxYmFVREJBQmpsRGVnSWpnNDRKQllJSE9VZDhKRm44T2RITVJpT3BGaXN3MDltdGdXd09uTmQ1aVhJS3RRU09vZXRZNFRvQWl6Mm5MWS1xTlM1OFhyMXBEUkhMMFBDd0NNNDIxRHFYRUNkV0JmSS1YeDE0VUgxWUdmNUMyR0F2b0c1dUU4ZzBPQ0JycGZ2LVJ0aWNfa1FWYmNZYmhNQk5pbEt1aHc?oc=5) (BusinessToday Malaysia)
+- [Oil Prices Rose As Strait Of Hormuz Risks Came Back](https://news.google.com/rss/articles/CBMihwFBVV95cUxOeDk0YkdzeThzNTI1SEJiVm43NlFaR3ZhRVM1a1BlalFiQWhCbkY3VUtZTFRabjQ5eV9xZkNRaUl3dEFWT21aTFQtSHVxVzlDUGdMZzY5YUIxY3Mtd2swTE9BSVNrc2ZXSjU5YkxocEtKZXdOZGpld200enNhQ0FWT1JvYTRLS00?oc=5) (Finimize)
+- [Dallas Fed Survey: Oil Producers Face Mounting Constraints on Growth in 2027](https://news.google.com/rss/articles/CBMijAFBVV95cUxOV2NNZExUMV9oYTl1cTFZNzVFTFEwWi1ISHF1VjJENld2OXpvdGZVQnFucnVUUVBnX3lRbnp4d0xXWGlCdE5pNklHZ0pTcXR3c2lja2E0M2JCSlhvU2VQSU1yakFoOUpGNm5IMVZuMkNaWG9lT3ZYZTREajVPWGQtUDN0SGdBX0h2dlFCLQ?oc=5) (Hart Energy)
+- [U.S. refineries likely to slow down next year, lifting pump prices, Phillips 66 CEO says](https://news.google.com/rss/articles/CBMirwFBVV95cUxPN1NGQkF0amxSUENJMnF2a01XOGdiSjJSZ3lzcDR6Vm95MXJ6c010RUQ4STJHQVB2ay1sMjl4NW1CQUZsTTBUQmpsMm9QUTRCZjBfb05GallORDB1RkRVeGo5WVpvS1R5Nm1pcFhpd0xRcDVjYUQ5VFJJLU1jLVRZaFNWV3REM0g4NEJLQkxZNWhqek9sWmMtWmxZZFczaFBTQzRtREdSUmJSMGJ4U29F?oc=5) (Seeking Alpha)
+- [Oil Prices Today: Brent Crude Holds Above $86 After 3% Rally As Tanker Attacks Raise Supply Concerns](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRmQ3amhxYnJZWlBvOEtvV0ZGd0xVTUp2bE1YN2VxdzhTS3BtUURZQmphSWp5cXJzN2JXOGpPd0ZneXJod29yZl93RjdDS3Q1Q1p2cUZjSmhCVVM2TlVZeHJmWHIwejNFVW53R3hjRnZReEN1eVdfSXl5aHFfSzNnVEJUNGdjdmthRmJkRDRXTnNDTGMtdmZRTGM0SHV3amNDTXZsOFp5N01CUVdwekxseElwVlpsZjdIVHlHQTFQOTJBaFAtWGhoRkFNRWREV3VpQXI2RHoxLXXSAeABQVVfeXFMUDFfUWNBNUx1cDFyQWpUTXh2VUVtRXFJeGVWWGJDTkZVLURieFRESE1uMzVvc3owdnlTRElGX2hxN2NiVENEUlRMM0dJRll2bzJJQm1BRWVPNGo5TlhjUkgxNVpMMzhzS21kZ3VwOEFwNzV3VDVPZlE2NzV6MjJTZm52SWlKdFd1M3p2S2tLaXg1bHlPcE8zTnpla05Kd2VKMGJ1b0hXeHFJcFVMNXYtYU9vSnFRWm5sUndFN3ZraHRvRmVBcXpEZ1dlZC1oTFBROVpOa0pWTHlsM0hRdWphc3I?oc=5) (NDTV Profit)
 
 **From EIA**
 
